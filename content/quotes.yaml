@@ -399,3 +399,27 @@
   translation: null
   source_url: https://en.wikisource.org/wiki/Essays:_First_Series/Self-Reliance
   verified: 2026-11-28
+- id: seneca-outstripped-yourself
+  mentor: seneca
+  text: "When you see many ahead of you, think how many are behind! If you would thank the gods, and be grateful for your past life, you should contemplate how many men you have outstripped. But what have you to do with the others? You have outstripped yourself."
+  work: Moral Letters to Lucilius
+  location: Letter 15
+  translation: Richard Mott Gummere (1917)
+  source_url: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_15
+  verified: 2026-11-28
+- id: marcus-thoughts-about-others
+  mentor: marcus-aurelius
+  text: "Do not waste the remainder of thy life in thoughts about others, when thou dost not refer thy thoughts to some object of common utility."
+  work: Meditations
+  location: Book III, 4
+  translation: George Long (1862)
+  source_url: https://en.wikisource.org/wiki/The_Thoughts_of_the_Emperor_Marcus_Aurelius_Antoninus/Book_III
+  verified: 2026-11-28
+- id: hillel-judge-not
+  mentor: hillel
+  text: "Judge not thy neighbour until thou art in his place"
+  work: Pirkei Avot (Ethics of the Fathers)
+  location: Aboth ii. 4
+  translation: Wilhelm Bacher, Encyclopædia Britannica (1911)
+  source_url: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hillel
+  verified: 2026-11-28

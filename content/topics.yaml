@@ -399,19 +399,19 @@
   mentor: seneca
   problem: envy
   query: seneca on envy and comparison
-  status: queued
+  status: published
 - slug: letters/marcus-aurelius-on-envy
   type: letter
   mentor: marcus-aurelius
   problem: envy
   query: marcus aurelius on envy
-  status: queued
+  status: published
 - slug: letters/hillel-on-envy
   type: letter
   mentor: hillel
   problem: envy
   query: hillel on envy
-  status: queued
+  status: published
 - slug: letters/epictetus-on-anger
   type: letter
   mentor: epictetus
@@ -447,4 +447,22 @@
   mentor: rumi
   problem: loneliness
   query: rumi on loneliness
+  status: queued
+- slug: letters/thoreau-on-anxiety
+  type: letter
+  mentor: thoreau
+  problem: anxiety
+  query: thoreau on anxiety and nature
+  status: queued
+- slug: letters/tolstoy-on-burnout
+  type: letter
+  mentor: tolstoy
+  problem: burnout
+  query: tolstoy on burnout and meaningful work
+  status: queued
+- slug: letters/dostoevsky-on-loneliness
+  type: letter
+  mentor: dostoevsky
+  problem: loneliness
+  query: dostoevsky on loneliness
   status: queued
