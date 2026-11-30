@@ -435,19 +435,19 @@
   mentor: confucius
   problem: anger
   query: confucius on anger
-  status: queued
+  status: published
 - slug: letters/socrates-on-loneliness
   type: letter
   mentor: socrates
   problem: loneliness
   query: socrates on loneliness and friendship
-  status: queued
+  status: published
 - slug: letters/rumi-on-loneliness
   type: letter
   mentor: rumi
   problem: loneliness
   query: rumi on loneliness
-  status: queued
+  status: published
 - slug: letters/thoreau-on-anxiety
   type: letter
   mentor: thoreau
@@ -483,4 +483,22 @@
   mentor: thoreau
   problem: envy
   query: thoreau on envy and simple living
+  status: queued
+- slug: letters/maimonides-on-envy
+  type: letter
+  mentor: maimonides
+  problem: envy
+  query: maimonides on envy
+  status: queued
+- slug: letters/hillel-on-loneliness
+  type: letter
+  mentor: hillel
+  problem: loneliness
+  query: hillel on loneliness and community
+  status: queued
+- slug: letters/rumi-on-anger
+  type: letter
+  mentor: rumi
+  problem: anger
+  query: rumi on anger
   status: queued

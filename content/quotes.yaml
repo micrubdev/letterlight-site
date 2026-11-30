@@ -447,3 +447,27 @@
   translation: Louise and Aylmer Maude (1906)
   source_url: https://en.wikisource.org/wiki/Twenty-three_Tales/Where_Love_Is,_God_Is
   verified: 2026-11-30
+- id: confucius-transfer-anger
+  mentor: confucius
+  text: "There was Yen Hui; he loved to learn. He did not transfer his anger; he did not repeat a fault."
+  work: Analects
+  location: Book VI, Chapter 2
+  translation: James Legge (1861)
+  source_url: https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/VI
+  verified: 2026-11-30
+- id: socrates-passion-for-friends
+  mentor: socrates
+  text: "I have a passion for friends; and I would rather have a good friend than the best cock or quail in the world"
+  work: Plato, Lysis
+  location: 211e
+  translation: Benjamin Jowett (1871)
+  source_url: https://en.wikisource.org/wiki/Lysis_(Jowett)
+  verified: 2026-11-30
+- id: rumi-secrets-of-my-heart
+  mentor: rumi
+  text: "Each interprets my notes in harmony with his own feelings, But not one fathoms the secrets of my heart."
+  work: Masnavi
+  location: Book I, The Song of the Reed
+  translation: Edward Henry Whinfield (1887)
+  source_url: https://en.wikisource.org/wiki/Masnavi_I_Ma'navi/Book_I
+  verified: 2026-11-30
