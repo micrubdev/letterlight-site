@@ -423,3 +423,27 @@
   translation: Wilhelm Bacher, Encyclopædia Britannica (1911)
   source_url: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hillel
   verified: 2026-11-28
+- id: epictetus-opinion-provokes
+  mentor: epictetus
+  text: "Remember, that not he who gives ill language or a blow insults, but the principle which represents these things as insulting. When, therefore, anyone provokes you, be assured that it is your own opinion which provokes you."
+  work: The Enchiridion
+  location: Chapter 20
+  translation: Elizabeth Carter (1758)
+  source_url: https://classics.mit.edu/Epictetus/epicench.html
+  verified: 2026-11-30
+- id: marcus-like-a-vine
+  mentor: marcus-aurelius
+  text: "so a man when he has done a good act does not call out for others to come and see, but he goes on to another act, as a vine goes on to produce again the grapes in season."
+  work: Meditations
+  location: Book V, 6
+  translation: George Long (1862)
+  source_url: https://en.wikisource.org/wiki/The_Thoughts_of_the_Emperor_Marcus_Aurelius_Antoninus/Book_V
+  verified: 2026-11-30
+- id: tolstoy-own-happiness
+  mentor: tolstoy
+  text: "As to your despair—that comes because you wish to live for your own happiness."
+  work: Where Love Is, God Is
+  location: Twenty-three Tales
+  translation: Louise and Aylmer Maude (1906)
+  source_url: https://en.wikisource.org/wiki/Twenty-three_Tales/Where_Love_Is,_God_Is
+  verified: 2026-11-30

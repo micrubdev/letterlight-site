@@ -417,19 +417,19 @@
   mentor: epictetus
   problem: anger
   query: epictetus on anger
-  status: queued
+  status: published
 - slug: letters/marcus-aurelius-on-caring-for-a-parent
   type: letter
   mentor: marcus-aurelius
   problem: caring-for-a-parent
   query: marcus aurelius on caring for a parent
-  status: queued
+  status: published
 - slug: letters/tolstoy-on-loneliness
   type: letter
   mentor: tolstoy
   problem: loneliness
   query: tolstoy on loneliness
-  status: queued
+  status: published
 - slug: letters/confucius-on-anger
   type: letter
   mentor: confucius
@@ -465,4 +465,22 @@
   mentor: dostoevsky
   problem: loneliness
   query: dostoevsky on loneliness
+  status: queued
+- slug: letters/epictetus-on-loneliness
+  type: letter
+  mentor: epictetus
+  problem: loneliness
+  query: epictetus on loneliness
+  status: queued
+- slug: letters/maimonides-on-anxiety
+  type: letter
+  mentor: maimonides
+  problem: anxiety
+  query: maimonides on anxiety
+  status: queued
+- slug: letters/thoreau-on-envy
+  type: letter
+  mentor: thoreau
+  problem: envy
+  query: thoreau on envy and simple living
   status: queued
