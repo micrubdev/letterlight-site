@@ -471,3 +471,27 @@
   translation: Edward Henry Whinfield (1887)
   source_url: https://en.wikisource.org/wiki/Masnavi_I_Ma'navi/Book_I
   verified: 2026-11-30
+- id: thoreau-starved-before-hungry
+  mentor: thoreau
+  text: "Why should we live with such hurry and waste of life? We are determined to be starved before we are hungry. Men say that a stitch in time saves nine, and so they take a thousand stitches today to save nine tomorrow."
+  work: Walden
+  location: Chapter II, "Where I Lived, and What I Lived For"
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Walden_(1893)_Thoreau/Chapter_II
+  verified: 2026-12-01
+- id: tolstoy-not-enough-land
+  mentor: tolstoy
+  text: "At first, in the bustle of building and settling down, Pahóm was pleased with it all, but when he got used to it he began to think that even here he had not enough land."
+  work: How Much Land Does a Man Need?
+  location: Twenty-three Tales
+  translation: Louise and Aylmer Maude (1906)
+  source_url: https://en.wikisource.org/wiki/Twenty-three_Tales/How_Much_Land_Does_a_Man_Need%3F
+  verified: 2026-12-01
+- id: dostoevsky-hardly-an-acquaintance
+  mentor: dostoevsky
+  text: "For though I had been living almost eight years in Petersburg I had hardly an acquaintance."
+  work: White Nights
+  location: First Night
+  translation: Constance Garnett (1918)
+  source_url: https://en.wikisource.org/wiki/White_Nights_and_Other_Stories/White_Nights/First_Night
+  verified: 2026-12-01

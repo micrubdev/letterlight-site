@@ -453,19 +453,19 @@
   mentor: thoreau
   problem: anxiety
   query: thoreau on anxiety and nature
-  status: queued
+  status: published
 - slug: letters/tolstoy-on-burnout
   type: letter
   mentor: tolstoy
   problem: burnout
   query: tolstoy on burnout and meaningful work
-  status: queued
+  status: published
 - slug: letters/dostoevsky-on-loneliness
   type: letter
   mentor: dostoevsky
   problem: loneliness
   query: dostoevsky on loneliness
-  status: queued
+  status: published
 - slug: letters/epictetus-on-loneliness
   type: letter
   mentor: epictetus
@@ -501,4 +501,22 @@
   mentor: rumi
   problem: anger
   query: rumi on anger
+  status: queued
+- slug: letters/dostoevsky-on-grief
+  type: letter
+  mentor: dostoevsky
+  problem: grief
+  query: dostoevsky on grief and suffering
+  status: queued
+- slug: letters/lao-tzu-on-envy
+  type: letter
+  mentor: lao-tzu
+  problem: envy
+  query: lao tzu on envy and contentment
+  status: queued
+- slug: letters/socrates-on-anger
+  type: letter
+  mentor: socrates
+  problem: anger
+  query: socrates on anger
   status: queued
