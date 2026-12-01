@@ -471,19 +471,19 @@
   mentor: epictetus
   problem: loneliness
   query: epictetus on loneliness
-  status: queued
+  status: published
 - slug: letters/maimonides-on-anxiety
   type: letter
   mentor: maimonides
   problem: anxiety
   query: maimonides on anxiety
-  status: queued
+  status: published
 - slug: letters/thoreau-on-envy
   type: letter
   mentor: thoreau
   problem: envy
   query: thoreau on envy and simple living
-  status: queued
+  status: published
 - slug: letters/maimonides-on-envy
   type: letter
   mentor: maimonides
@@ -519,4 +519,22 @@
   mentor: socrates
   problem: anger
   query: socrates on anger
+  status: queued
+- slug: letters/maimonides-on-burnout
+  type: letter
+  mentor: maimonides
+  problem: burnout
+  query: maimonides on burnout and moderation
+  status: queued
+- slug: letters/emerson-on-anxiety
+  type: letter
+  mentor: emerson
+  problem: anxiety
+  query: emerson on anxiety and self-trust
+  status: queued
+- slug: letters/confucius-on-loneliness
+  type: letter
+  mentor: confucius
+  problem: loneliness
+  query: confucius on loneliness and friendship
   status: queued

@@ -495,3 +495,27 @@
   translation: Constance Garnett (1918)
   source_url: https://en.wikisource.org/wiki/White_Nights_and_Other_Stories/White_Nights/First_Night
   verified: 2026-12-01
+- id: epictetus-alone-not-solitary
+  mentor: epictetus
+  text: "For because a man is alone, he is not for that reason also solitary; just as though a man is among numbers, he is not therefore not solitary."
+  work: Discourses
+  location: Book III, Chapter 13
+  translation: George Long (1890)
+  source_url: https://classics.mit.edu/Epictetus/discourses.3.three.html
+  verified: 2026-12-01
+- id: maimonides-gloomy-moods
+  mentor: maimonides
+  text: "one who suffers from melancholia may rid himself of it by listening to singing and all kinds of instrumental music, by strolling through beautiful gardens and splendid buildings, by gazing upon beautiful pictures, and other things that enliven the mind, and dissipate gloomy moods."
+  work: Eight Chapters on Ethics
+  location: Chapter V
+  translation: Joseph I. Gorfinkle (1912)
+  source_url: https://en.wikisource.org/wiki/Eight_chapters_of_Maimonides_on_Ethics/Chapter_V
+  verified: 2026-12-01
+- id: thoreau-afford-to-let-alone
+  mentor: thoreau
+  text: "a man is rich in proportion to the number of things which he can afford to let alone."
+  work: Walden
+  location: Chapter II, "Where I Lived, and What I Lived For"
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Walden_(1893)_Thoreau/Chapter_II
+  verified: 2026-12-01
