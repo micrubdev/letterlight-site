@@ -519,3 +519,27 @@
   translation: null
   source_url: https://en.wikisource.org/wiki/Walden_(1893)_Thoreau/Chapter_II
   verified: 2026-12-01
+- id: maimonides-contented-with-his-lot
+  mentor: maimonides
+  text: "that is, one who is satisfied with what fortune brings him, and who does not grieve on account of things which he does not possess."
+  work: Eight Chapters on Ethics
+  location: Chapter VII
+  translation: Joseph I. Gorfinkle (1912)
+  source_url: https://en.wikisource.org/wiki/Eight_chapters_of_Maimonides_on_Ethics/Chapter_VII
+  verified: 2026-12-01
+- id: hillel-separate-not
+  mentor: hillel
+  text: "Separate not thyself from the congregation"
+  work: Pirkei Avot (Ethics of the Fathers)
+  location: Aboth ii. 4
+  translation: Wilhelm Bacher, Encyclopædia Britannica (1911)
+  source_url: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hillel
+  verified: 2026-12-01
+- id: rumi-polished-mirror
+  mentor: rumi
+  text: "But if thou takest umbrage at every rub, How wilt thou become a polished mirror?"
+  work: Masnavi
+  location: Book I, after the story of the man who was tattooed
+  translation: Edward Henry Whinfield (1887)
+  source_url: https://en.wikisource.org/wiki/Masnavi_I_Ma'navi/Book_I
+  verified: 2026-12-01

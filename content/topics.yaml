@@ -489,19 +489,19 @@
   mentor: maimonides
   problem: envy
   query: maimonides on envy
-  status: queued
+  status: published
 - slug: letters/hillel-on-loneliness
   type: letter
   mentor: hillel
   problem: loneliness
   query: hillel on loneliness and community
-  status: queued
+  status: published
 - slug: letters/rumi-on-anger
   type: letter
   mentor: rumi
   problem: anger
   query: rumi on anger
-  status: queued
+  status: published
 - slug: letters/dostoevsky-on-grief
   type: letter
   mentor: dostoevsky
@@ -537,4 +537,22 @@
   mentor: confucius
   problem: loneliness
   query: confucius on loneliness and friendship
+  status: queued
+- slug: letters/lao-tzu-on-loneliness
+  type: letter
+  mentor: lao-tzu
+  problem: loneliness
+  query: lao tzu on solitude and loneliness
+  status: queued
+- slug: letters/seneca-on-anxiety
+  type: letter
+  mentor: seneca
+  problem: anxiety
+  query: seneca on anxiety
+  status: queued
+- slug: letters/epictetus-on-burnout
+  type: letter
+  mentor: epictetus
+  problem: burnout
+  query: epictetus on burnout
   status: queued
