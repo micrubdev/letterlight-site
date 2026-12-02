@@ -551,3 +551,67 @@
   translation: Constance Garnett (1912)
   source_url: https://en.wikisource.org/wiki/The_Brothers_Karamazov/Book_II/Chapter_3
   verified: 2026-12-01
+- id: laotzu-sufficiency-of-contentment
+  mentor: lao-tzu
+  text: "There is no guilt greater than to sanction ambition; no calamity greater than to be discontented with one's lot; no fault greater than the wish to be getting. Therefore the sufficiency of contentment is an enduring and unchanging sufficiency."
+  work: Tao Te Ching
+  location: Chapter 46
+  translation: James Legge (1891)
+  source_url: https://en.wikisource.org/wiki/Tâo_Teh_King
+  verified: 2026-12-02
+- id: socrates-evil-for-evil
+  mentor: socrates
+  text: "Then we ought not to retaliate or render evil for evil to any one, whatever evil we may have suffered from him."
+  work: Plato, Crito
+  location: 49c
+  translation: Benjamin Jowett (1871)
+  source_url: https://en.wikisource.org/wiki/Crito_(Jowett)
+  verified: 2026-12-02
+- id: maimonides-rest-and-refreshment
+  mentor: maimonides
+  text: "just as the body becomes exhausted from hard labor, and then by rest and refreshment recovers, so is it necessary for the mind to have relaxation by gazing upon pictures and other beautiful objects, that its weariness may be dispelled."
+  work: Eight Chapters on Ethics
+  location: Chapter V
+  translation: Joseph I. Gorfinkle (1912)
+  source_url: https://en.wikisource.org/wiki/Eight_chapters_of_Maimonides_on_Ethics/Chapter_V
+  verified: 2026-12-02
+- id: emerson-roses-under-my-window
+  mentor: emerson
+  text: "These roses under my window make no reference to former roses or to better ones; they are for what they are; they exist with God to-day. There is no time to them."
+  work: Self-Reliance
+  location: Essays, First Series (1841)
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Essays:_First_Series/Self-Reliance
+  verified: 2026-12-02
+- id: confucius-virtue-has-neighbors
+  mentor: confucius
+  text: "Virtue is not left to stand alone. He who practises it will have neighbors."
+  work: Analects
+  location: Book IV, Chapter 25
+  translation: James Legge (1861)
+  source_url: https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/IV
+  verified: 2026-12-02
+- id: laotzu-no-home-to-go-to
+  mentor: lao-tzu
+  text: "I look dejected and forlorn, as if I had no home to go to. The multitude of men all have enough and to spare. I alone seem to have lost everything."
+  work: Tao Te Ching
+  location: Chapter 20
+  translation: James Legge (1891)
+  source_url: https://en.wikisource.org/wiki/Tâo_Teh_King
+  verified: 2026-12-02
+- id: seneca-cease-to-hope
+  mentor: seneca
+  text: "the limiting of desires helps also to cure fears: “Cease to hope,” he says, “and you will cease to fear.”"
+  work: Moral Letters to Lucilius
+  location: Letter 5
+  translation: Richard Mott Gummere (1917)
+  source_url: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_5
+  verified: 2026-12-02
+- id: epictetus-precedes-and-follows
+  mentor: epictetus
+  text: "In every affair consider what precedes and follows, and then undertake it. Otherwise you will begin with spirit; but not having thought of the consequences, when some of them appear you will shamefully desist."
+  work: The Enchiridion
+  location: Chapter 29
+  translation: Elizabeth Carter (1758)
+  source_url: https://classics.mit.edu/Epictetus/epicench.html
+  verified: 2026-12-02

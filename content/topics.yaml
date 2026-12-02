@@ -513,46 +513,116 @@
   mentor: lao-tzu
   problem: envy
   query: lao tzu on envy and contentment
-  status: queued
+  status: published
 - slug: letters/socrates-on-anger
   type: letter
   mentor: socrates
   problem: anger
   query: socrates on anger
-  status: queued
+  status: published
 - slug: letters/maimonides-on-burnout
   type: letter
   mentor: maimonides
   problem: burnout
   query: maimonides on burnout and moderation
-  status: queued
+  status: published
 - slug: letters/emerson-on-anxiety
   type: letter
   mentor: emerson
   problem: anxiety
   query: emerson on anxiety and self-trust
-  status: queued
+  status: published
 - slug: letters/confucius-on-loneliness
   type: letter
   mentor: confucius
   problem: loneliness
   query: confucius on loneliness and friendship
-  status: queued
+  status: published
 - slug: letters/lao-tzu-on-loneliness
   type: letter
   mentor: lao-tzu
   problem: loneliness
   query: lao tzu on solitude and loneliness
-  status: queued
+  status: published
 - slug: letters/seneca-on-anxiety
   type: letter
   mentor: seneca
   problem: anxiety
   query: seneca on anxiety
-  status: queued
+  status: published
 - slug: letters/epictetus-on-burnout
   type: letter
   mentor: epictetus
   problem: burnout
   query: epictetus on burnout
+  status: published
+- slug: journaling-prompts/losing-your-job
+  type: guide
+  problem: losing-your-job
+  query: journaling prompts for losing your job
+  status: published
+- slug: journaling-prompts/caring-for-a-parent
+  type: guide
+  problem: caring-for-a-parent
+  query: journaling prompts for caregivers caring for a parent
+  status: published
+- slug: letters/seneca-on-gratitude
+  type: letter
+  mentor: seneca
+  problem: gratitude
+  query: seneca on gratitude
+  status: queued
+- slug: letters/marcus-aurelius-on-gratitude
+  type: letter
+  mentor: marcus-aurelius
+  problem: gratitude
+  query: marcus aurelius on gratitude
+  status: queued
+- slug: letters/epictetus-on-gratitude
+  type: letter
+  mentor: epictetus
+  problem: gratitude
+  query: epictetus on gratitude
+  status: queued
+- slug: letters/thoreau-on-gratitude
+  type: letter
+  mentor: thoreau
+  problem: gratitude
+  query: thoreau on gratitude
+  status: queued
+- slug: letters/chekhov-on-gratitude
+  type: letter
+  mentor: chekhov
+  problem: gratitude
+  query: chekhov on gratitude
+  status: queued
+- slug: letters/lao-tzu-on-breakup
+  type: letter
+  mentor: lao-tzu
+  problem: breakup
+  query: lao tzu on breakup
+  status: queued
+- slug: letters/seneca-on-breakup
+  type: letter
+  mentor: seneca
+  problem: breakup
+  query: seneca on breakup
+  status: queued
+- slug: letters/epictetus-on-breakup
+  type: letter
+  mentor: epictetus
+  problem: breakup
+  query: epictetus on breakup
+  status: queued
+- slug: letters/marcus-aurelius-on-starting-over
+  type: letter
+  mentor: marcus-aurelius
+  problem: starting-over
+  query: marcus aurelius on starting over
+  status: queued
+- slug: letters/lao-tzu-on-fear-of-death
+  type: letter
+  mentor: lao-tzu
+  problem: fear-of-death
+  query: lao tzu on fear of death
   status: queued
