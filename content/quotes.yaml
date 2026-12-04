@@ -615,3 +615,83 @@
   translation: Elizabeth Carter (1758)
   source_url: https://classics.mit.edu/Epictetus/epicench.html
   verified: 2026-12-02
+- id: seneca-gratitude-returns
+  mentor: seneca
+  text: "We should try by all means to be as grateful as possible. For gratitude is a good thing for ourselves, in a sense in which justice, that is commonly supposed to concern other persons, is not; gratitude returns in large measure unto itself."
+  work: Moral Letters to Lucilius
+  location: Letter 81
+  translation: Richard Mott Gummere (1920)
+  source_url: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_81
+  verified: 2026-12-04
+- id: marcus-indebted-to-the-gods
+  mentor: marcus-aurelius
+  text: "To the gods I am indebted for having good grandfathers, good parents, a good sister, good teachers, good associates, good kinsmen and friends, nearly everything good."
+  work: Meditations
+  location: Book I, 17
+  translation: George Long (1862)
+  source_url: https://en.wikisource.org/wiki/The_Thoughts_of_the_Emperor_Marcus_Aurelius_Antoninus/Book_I
+  verified: 2026-12-04
+- id: epictetus-grateful-disposition
+  mentor: epictetus
+  text: "it is easy to praise Providence, if a man possesses these two qualities, the faculty of seeing what belongs and happens to all persons and things, and a grateful disposition."
+  work: Discourses
+  location: Book I, Chapter 6
+  translation: George Long (1890)
+  source_url: https://classics.mit.edu/Epictetus/discourses.1.one.html
+  verified: 2026-12-04
+- id: thoreau-cheerful-invitation
+  mentor: thoreau
+  text: "Every morning was a cheerful invitation to make my life of equal simplicity, and I may say innocence, with Nature herself."
+  work: Walden
+  location: Chapter II, "Where I Lived, and What I Lived For"
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Walden_(1893)_Thoreau/Chapter_II
+  verified: 2026-12-04
+- id: laotzu-worn-out-new
+  mentor: lao-tzu
+  text: "The partial becomes complete; the crooked, straight; the empty, full; the worn out, new."
+  work: Tao Te Ching
+  location: Chapter 22
+  translation: James Legge (1891)
+  source_url: https://en.wikisource.org/wiki/Tâo_Teh_King
+  verified: 2026-12-04
+- id: seneca-phidias-statue
+  mentor: seneca
+  text: "Just as Phidias, if he lose a statue, can straightway carve another, even so our master in the art of making friendships can fill the place of a friend he has lost."
+  work: Moral Letters to Lucilius
+  location: Letter 9
+  translation: Richard Mott Gummere (1917)
+  source_url: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_9
+  verified: 2026-12-04
+- id: epictetus-not-by-things
+  mentor: epictetus
+  text: "Men are disturbed, not by things, but by the principles and notions which they form concerning things."
+  work: The Enchiridion
+  location: Chapter 5
+  translation: Elizabeth Carter (1758)
+  source_url: https://classics.mit.edu/Epictetus/epicench.html
+  verified: 2026-12-04
+- id: marcus-recover-thy-life
+  mentor: marcus-aurelius
+  text: "To recover thy life is in thy power. Look at things again as thou didst use to look at them; for in this consists the recovery of thy life."
+  work: Meditations
+  location: Book VII, 2
+  translation: George Long (1862)
+  source_url: https://en.wikisource.org/wiki/The_Thoughts_of_the_Emperor_Marcus_Aurelius_Antoninus/Book_VII
+  verified: 2026-12-04
+- id: chekhov-everything-is-beautiful
+  mentor: chekhov
+  text: "Gurov thought how in reality everything is beautiful in this world when one reflects: everything except what we think or do ourselves when we forget our human dignity and the higher aims of our existence."
+  work: The Lady with the Dog
+  location: Part II
+  translation: Constance Garnett (1917)
+  source_url: https://en.wikisource.org/wiki/The_Tales_of_Chekhov/Volume_3/The_Lady_with_the_Dog
+  verified: 2026-12-04
+- id: laotzu-return-to-its-root
+  mentor: lao-tzu
+  text: "When things (in the vegetable world) have displayed their luxuriant growth, we see each of them return to its root. This returning to their root is what we call the state of stillness"
+  work: Tao Te Ching
+  location: Chapter 16
+  translation: James Legge (1891)
+  source_url: https://en.wikisource.org/wiki/Tâo_Teh_King
+  verified: 2026-12-04

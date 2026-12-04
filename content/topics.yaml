@@ -571,58 +571,116 @@
   mentor: seneca
   problem: gratitude
   query: seneca on gratitude
-  status: queued
+  status: published
 - slug: letters/marcus-aurelius-on-gratitude
   type: letter
   mentor: marcus-aurelius
   problem: gratitude
   query: marcus aurelius on gratitude
-  status: queued
+  status: published
 - slug: letters/epictetus-on-gratitude
   type: letter
   mentor: epictetus
   problem: gratitude
   query: epictetus on gratitude
-  status: queued
+  status: published
 - slug: letters/thoreau-on-gratitude
   type: letter
   mentor: thoreau
   problem: gratitude
   query: thoreau on gratitude
-  status: queued
+  status: published
 - slug: letters/chekhov-on-gratitude
   type: letter
   mentor: chekhov
   problem: gratitude
   query: chekhov on gratitude
-  status: queued
+  status: published
 - slug: letters/lao-tzu-on-breakup
   type: letter
   mentor: lao-tzu
   problem: breakup
   query: lao tzu on breakup
-  status: queued
+  status: published
 - slug: letters/seneca-on-breakup
   type: letter
   mentor: seneca
   problem: breakup
   query: seneca on breakup
-  status: queued
+  status: published
 - slug: letters/epictetus-on-breakup
   type: letter
   mentor: epictetus
   problem: breakup
   query: epictetus on breakup
-  status: queued
+  status: published
 - slug: letters/marcus-aurelius-on-starting-over
   type: letter
   mentor: marcus-aurelius
   problem: starting-over
   query: marcus aurelius on starting over
-  status: queued
+  status: published
 - slug: letters/lao-tzu-on-fear-of-death
   type: letter
   mentor: lao-tzu
   problem: fear-of-death
   query: lao tzu on fear of death
+  status: published
+- slug: journaling-prompts/breakup
+  type: guide
+  problem: breakup
+  query: journaling prompts for a breakup
+  status: queued
+- slug: letters/seneca-on-fear-of-death
+  type: letter
+  mentor: seneca
+  problem: fear-of-death
+  query: seneca on fear of death
+  status: queued
+- slug: letters/epictetus-on-starting-over
+  type: letter
+  mentor: epictetus
+  problem: starting-over
+  query: epictetus on starting over
+  status: queued
+- slug: letters/emerson-on-gratitude
+  type: letter
+  mentor: emerson
+  problem: gratitude
+  query: ralph waldo emerson on gratitude
+  status: queued
+- slug: letters/marcus-aurelius-on-breakup
+  type: letter
+  mentor: marcus-aurelius
+  problem: breakup
+  query: marcus aurelius on breakup
+  status: queued
+- slug: journaling-prompts/fear-of-death
+  type: guide
+  problem: fear-of-death
+  query: journaling prompts for fear of death
+  status: queued
+- slug: letters/seneca-on-starting-over
+  type: letter
+  mentor: seneca
+  problem: starting-over
+  query: seneca on starting over
+  status: queued
+- slug: letters/epictetus-on-procrastination
+  type: letter
+  mentor: epictetus
+  problem: procrastination
+  query: epictetus on procrastination
+  status: queued
+- slug: letters/thoreau-on-procrastination
+  type: letter
+  mentor: thoreau
+  problem: procrastination
+  query: henry david thoreau on procrastination
+  status: queued
+- slug: letters/emerson-on-fear-of-death
+  type: letter
+  mentor: emerson
+  problem: fear-of-death
+  query: ralph waldo emerson on fear of death
   status: queued
