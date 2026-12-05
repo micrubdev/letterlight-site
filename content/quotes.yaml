@@ -695,3 +695,67 @@
   translation: James Legge (1891)
   source_url: https://en.wikisource.org/wiki/Tâo_Teh_King
   verified: 2026-12-04
+- id: seneca-die-every-day
+  mentor: seneca
+  text: "we do not suddenly fall on death, but advance towards it by slight degrees; we die every day."
+  work: Moral Letters to Lucilius
+  location: Letter 24
+  translation: Richard Mott Gummere (1917)
+  source_url: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_24
+  verified: 2026-12-05
+- id: epictetus-fig-must-ripen
+  mentor: epictetus
+  text: "Nothing great, said Epictetus, is produced suddenly, since not even the grape or the fig is. If you say to me now that you want a fig, I will answer to you that it requires time: let it flower first, then put forth fruit, and then ripen."
+  work: Discourses
+  location: Book I, Chapter 15
+  translation: George Long (1890)
+  source_url: https://classics.mit.edu/Epictetus/discourses.1.one.html
+  verified: 2026-12-05
+- id: emerson-preachers-of-beauty
+  mentor: emerson
+  text: "But every night come out these preachers of beauty, and light the universe with their admonishing smile."
+  work: Nature
+  location: Chapter I
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Nature_(1836)/Chapter_1
+  verified: 2026-12-05
+- id: marcus-wipe-out-this-judgment
+  mentor: marcus-aurelius
+  text: "If thou art pained by any external thing, it is not this thing that disturbs thee, but thy own judgment about it. And it is in thy power to wipe out this judgment now."
+  work: Meditations
+  location: Book VIII, 47
+  translation: George Long (1862)
+  source_url: https://en.wikisource.org/wiki/The_Thoughts_of_the_Emperor_Marcus_Aurelius_Antoninus/Book_VIII
+  verified: 2026-12-05
+- id: seneca-bent-timber
+  mentor: seneca
+  text: "There is nothing that will not surrender to persistent treatment, to concentrated and careful attention; however much the timber may be bent, you can make it straight again."
+  work: Moral Letters to Lucilius
+  location: Letter 50
+  translation: Richard Mott Gummere (1917)
+  source_url: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_50
+  verified: 2026-12-05
+- id: epictetus-how-long-put-off
+  mentor: epictetus
+  text: "How long, then, will you put off thinking yourself worthy of the highest improvements and follow the distinctions of reason?"
+  work: The Enchiridion
+  location: Chapter 51
+  translation: Elizabeth Carter (1758)
+  source_url: https://classics.mit.edu/Epictetus/epicench.html
+  verified: 2026-12-05
+- id: thoreau-kill-time
+  mentor: thoreau
+  text: "As if you could kill time without injuring eternity."
+  work: Walden
+  location: Chapter I, "Economy"
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Walden_(1893)_Thoreau/Chapter_I
+  verified: 2026-12-05
+- id: emerson-transparent-eyeball
+  mentor: emerson
+  text: "I become a transparent eye-ball. I am nothing. I see all. The currents of the Universal Being circulate through me; I am part or particle of God."
+  work: Nature
+  location: Chapter I
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Nature_(1836)/Chapter_1
+  verified: 2026-12-05

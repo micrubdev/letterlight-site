@@ -630,57 +630,117 @@
   type: guide
   problem: breakup
   query: journaling prompts for a breakup
-  status: queued
+  status: published
 - slug: letters/seneca-on-fear-of-death
   type: letter
   mentor: seneca
   problem: fear-of-death
   query: seneca on fear of death
-  status: queued
+  status: published
 - slug: letters/epictetus-on-starting-over
   type: letter
   mentor: epictetus
   problem: starting-over
   query: epictetus on starting over
-  status: queued
+  status: published
 - slug: letters/emerson-on-gratitude
   type: letter
   mentor: emerson
   problem: gratitude
   query: ralph waldo emerson on gratitude
-  status: queued
+  status: published
 - slug: letters/marcus-aurelius-on-breakup
   type: letter
   mentor: marcus-aurelius
   problem: breakup
   query: marcus aurelius on breakup
-  status: queued
+  status: published
 - slug: journaling-prompts/fear-of-death
   type: guide
   problem: fear-of-death
   query: journaling prompts for fear of death
-  status: queued
+  status: published
 - slug: letters/seneca-on-starting-over
   type: letter
   mentor: seneca
   problem: starting-over
   query: seneca on starting over
-  status: queued
+  status: published
 - slug: letters/epictetus-on-procrastination
   type: letter
   mentor: epictetus
   problem: procrastination
   query: epictetus on procrastination
-  status: queued
+  status: published
 - slug: letters/thoreau-on-procrastination
   type: letter
   mentor: thoreau
   problem: procrastination
   query: henry david thoreau on procrastination
-  status: queued
+  status: published
 - slug: letters/emerson-on-fear-of-death
   type: letter
   mentor: emerson
   problem: fear-of-death
   query: ralph waldo emerson on fear of death
+  status: published
+- slug: letters/marcus-aurelius-on-burnout
+  type: letter
+  mentor: marcus-aurelius
+  problem: burnout
+  query: marcus aurelius on burnout
+  status: queued
+- slug: letters/thoreau-on-fear-of-death
+  type: letter
+  mentor: thoreau
+  problem: fear-of-death
+  query: henry david thoreau on fear of death
+  status: queued
+- slug: letters/emerson-on-procrastination
+  type: letter
+  mentor: emerson
+  problem: procrastination
+  query: ralph waldo emerson on procrastination
+  status: queued
+- slug: letters/thoreau-on-breakup
+  type: letter
+  mentor: thoreau
+  problem: breakup
+  query: henry david thoreau on breakup
+  status: queued
+- slug: letters/socrates-on-gratitude
+  type: letter
+  mentor: socrates
+  problem: gratitude
+  query: socrates on gratitude
+  status: queued
+- slug: letters/emerson-on-breakup
+  type: letter
+  mentor: emerson
+  problem: breakup
+  query: ralph waldo emerson on breakup
+  status: queued
+- slug: letters/confucius-on-gratitude
+  type: letter
+  mentor: confucius
+  problem: gratitude
+  query: confucius on gratitude
+  status: queued
+- slug: letters/lao-tzu-on-gratitude
+  type: letter
+  mentor: lao-tzu
+  problem: gratitude
+  query: lao tzu on gratitude
+  status: queued
+- slug: letters/lao-tzu-on-starting-over
+  type: letter
+  mentor: lao-tzu
+  problem: starting-over
+  query: lao tzu on starting over
+  status: queued
+- slug: letters/epictetus-on-caring-for-a-parent
+  type: letter
+  mentor: epictetus
+  problem: caring-for-a-parent
+  query: epictetus on caring for an aging parent
   status: queued
