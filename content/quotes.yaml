@@ -759,3 +759,83 @@
   translation: null
   source_url: https://en.wikisource.org/wiki/Nature_(1836)/Chapter_1
   verified: 2026-12-05
+- id: marcus-retire-into-thyself
+  mentor: marcus-aurelius
+  text: "it is in thy power whenever thou shalt choose to retire into thyself. For nowhere either with more quiet or more freedom from trouble does a man retire than into his own soul"
+  work: Meditations
+  location: Book IV, 3
+  translation: George Long (1862)
+  source_url: https://en.wikisource.org/wiki/The_Thoughts_of_the_Emperor_Marcus_Aurelius_Antoninus/Book_IV
+  verified: 2026-12-08
+- id: thoreau-live-deliberately
+  mentor: thoreau
+  text: "I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived."
+  work: Walden
+  location: Chapter II, "Where I Lived, and What I Lived For"
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Walden_(1893)_Thoreau/Chapter_II
+  verified: 2026-12-08
+- id: emerson-man-postpones
+  mentor: emerson
+  text: "But man postpones or remembers; he does not live in the present, but with reverted eye laments the past, or, heedless of the riches that surround him, stands on tiptoe to foresee the future."
+  work: Self-Reliance
+  location: Essays, First Series (1841)
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Essays:_First_Series/Self-Reliance
+  verified: 2026-12-08
+- id: thoreau-meet-it-and-live-it
+  mentor: thoreau
+  text: "However mean your life is, meet it and live it; do not shun it and call it hard names."
+  work: Walden
+  location: Conclusion
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Walden_(1893)_Thoreau/Chapter_XVIII
+  verified: 2026-12-08
+- id: socrates-prayer-to-pan
+  mentor: socrates
+  text: "Beloved Pan, and all ye other gods who haunt this place, give me beauty in the inward soul; and may the outward and inward man be at one. May I reckon the wise to be the wealthy, and may I have such a quantity of gold as a temperate man and he only can bear and carry."
+  work: Plato, Phaedrus
+  location: 279b–c
+  translation: Benjamin Jowett
+  source_url: https://en.wikisource.org/wiki/Phaedrus_(Jowett)
+  verified: 2026-12-08
+- id: emerson-remedial-force
+  mentor: emerson
+  text: "A fever, a mutilation, a cruel disappointment, a loss of wealth, a loss of friends, seems at the moment unpaid loss, and unpayable. But the sure years reveal the deep remedial force that underlies all facts."
+  work: Compensation
+  location: Essays, First Series (1841)
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Essays:_First_Series/Compensation
+  verified: 2026-12-08
+- id: confucius-bended-arm
+  mentor: confucius
+  text: "With coarse rice to eat, with water to drink, and my bended arm for a pillow;—I have still joy in the midst of these things."
+  work: Analects
+  location: Book VII, Chapter 15
+  translation: James Legge (1861)
+  source_url: https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/VII
+  verified: 2026-12-08
+- id: laotzu-satisfied-is-rich
+  mentor: lao-tzu
+  text: "He who is satisfied with his lot is rich; he who goes on acting with energy has a (firm) will."
+  work: Tao Te Ching
+  location: Chapter 33
+  translation: James Legge (1891)
+  source_url: https://en.wikisource.org/wiki/Tâo_Teh_King
+  verified: 2026-12-08
+- id: laotzu-great-from-small
+  mentor: lao-tzu
+  text: "All difficult things in the world are sure to arise from a previous state in which they were easy, and all great things from one in which they were small."
+  work: Tao Te Ching
+  location: Chapter 63
+  translation: James Legge (1891)
+  source_url: https://en.wikisource.org/wiki/Tâo_Teh_King
+  verified: 2026-12-08
+- id: epictetus-duties-by-relations
+  mentor: epictetus
+  text: "Duties are universally measured by relations. Is anyone a father? If so, it is implied that the children should take care of him, submit to him in everything, patiently listen to his reproaches, his correction."
+  work: The Enchiridion
+  location: Chapter 30
+  translation: Elizabeth Carter (1758)
+  source_url: https://classics.mit.edu/Epictetus/epicench.html
+  verified: 2026-12-08

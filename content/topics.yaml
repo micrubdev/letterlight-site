@@ -689,58 +689,118 @@
   mentor: marcus-aurelius
   problem: burnout
   query: marcus aurelius on burnout
-  status: queued
+  status: published
 - slug: letters/thoreau-on-fear-of-death
   type: letter
   mentor: thoreau
   problem: fear-of-death
   query: henry david thoreau on fear of death
-  status: queued
+  status: published
 - slug: letters/emerson-on-procrastination
   type: letter
   mentor: emerson
   problem: procrastination
   query: ralph waldo emerson on procrastination
-  status: queued
+  status: published
 - slug: letters/thoreau-on-breakup
   type: letter
   mentor: thoreau
   problem: breakup
   query: henry david thoreau on breakup
-  status: queued
+  status: published
 - slug: letters/socrates-on-gratitude
   type: letter
   mentor: socrates
   problem: gratitude
   query: socrates on gratitude
-  status: queued
+  status: published
 - slug: letters/emerson-on-breakup
   type: letter
   mentor: emerson
   problem: breakup
   query: ralph waldo emerson on breakup
-  status: queued
+  status: published
 - slug: letters/confucius-on-gratitude
   type: letter
   mentor: confucius
   problem: gratitude
   query: confucius on gratitude
-  status: queued
+  status: published
 - slug: letters/lao-tzu-on-gratitude
   type: letter
   mentor: lao-tzu
   problem: gratitude
   query: lao tzu on gratitude
-  status: queued
+  status: published
 - slug: letters/lao-tzu-on-starting-over
   type: letter
   mentor: lao-tzu
   problem: starting-over
   query: lao tzu on starting over
-  status: queued
+  status: published
 - slug: letters/epictetus-on-caring-for-a-parent
   type: letter
   mentor: epictetus
   problem: caring-for-a-parent
   query: epictetus on caring for an aging parent
+  status: published
+- slug: letters/emerson-on-anger
+  type: letter
+  mentor: emerson
+  problem: anger
+  query: ralph waldo emerson on anger
+  status: queued
+- slug: letters/thoreau-on-anger
+  type: letter
+  mentor: thoreau
+  problem: anger
+  query: henry david thoreau on anger
+  status: queued
+- slug: letters/tolstoy-on-gratitude
+  type: letter
+  mentor: tolstoy
+  problem: gratitude
+  query: leo tolstoy on gratitude
+  status: queued
+- slug: letters/socrates-on-procrastination
+  type: letter
+  mentor: socrates
+  problem: procrastination
+  query: socrates on procrastination
+  status: queued
+- slug: letters/confucius-on-starting-over
+  type: letter
+  mentor: confucius
+  problem: starting-over
+  query: confucius on starting over
+  status: queued
+- slug: letters/hillel-on-gratitude
+  type: letter
+  mentor: hillel
+  problem: gratitude
+  query: hillel the elder on gratitude
+  status: queued
+- slug: letters/socrates-on-burnout
+  type: letter
+  mentor: socrates
+  problem: burnout
+  query: socrates on burnout
+  status: queued
+- slug: letters/tolstoy-on-anger
+  type: letter
+  mentor: tolstoy
+  problem: anger
+  query: leo tolstoy on anger
+  status: queued
+- slug: letters/maimonides-on-procrastination
+  type: letter
+  mentor: maimonides
+  problem: procrastination
+  query: maimonides on procrastination
+  status: queued
+- slug: letters/confucius-on-burnout
+  type: letter
+  mentor: confucius
+  problem: burnout
+  query: confucius on burnout
   status: queued
