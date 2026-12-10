@@ -749,49 +749,49 @@
   mentor: emerson
   problem: anger
   query: ralph waldo emerson on anger
-  status: queued
+  status: published
 - slug: letters/thoreau-on-anger
   type: letter
   mentor: thoreau
   problem: anger
   query: henry david thoreau on anger
-  status: queued
+  status: published
 - slug: letters/tolstoy-on-gratitude
   type: letter
   mentor: tolstoy
   problem: gratitude
   query: leo tolstoy on gratitude
-  status: queued
+  status: published
 - slug: letters/socrates-on-procrastination
   type: letter
   mentor: socrates
   problem: procrastination
   query: socrates on procrastination
-  status: queued
+  status: published
 - slug: letters/confucius-on-starting-over
   type: letter
   mentor: confucius
   problem: starting-over
   query: confucius on starting over
-  status: queued
+  status: published
 - slug: letters/hillel-on-gratitude
   type: letter
   mentor: hillel
   problem: gratitude
   query: hillel the elder on gratitude
-  status: queued
+  status: published
 - slug: letters/socrates-on-burnout
   type: letter
   mentor: socrates
   problem: burnout
   query: socrates on burnout
-  status: queued
+  status: published
 - slug: letters/tolstoy-on-anger
   type: letter
   mentor: tolstoy
   problem: anger
   query: leo tolstoy on anger
-  status: queued
+  status: published
 - slug: letters/maimonides-on-procrastination
   type: letter
   mentor: maimonides
@@ -803,4 +803,72 @@
   mentor: confucius
   problem: burnout
   query: confucius on burnout
+  status: queued
+- slug: facts/confucius
+  type: facts
+  mentor: confucius
+  query: facts about confucius
+  status: published
+- slug: facts/lao-tzu
+  type: facts
+  mentor: lao-tzu
+  query: facts about lao tzu
+  status: published
+- slug: letters/buddha-on-gratitude
+  type: letter
+  mentor: buddha
+  problem: gratitude
+  query: buddha on gratitude
+  status: queued
+- slug: letters/rumi-on-anxiety
+  type: letter
+  mentor: rumi
+  problem: anxiety
+  query: rumi on anxiety
+  status: queued
+- slug: letters/socrates-on-anxiety
+  type: letter
+  mentor: socrates
+  problem: anxiety
+  query: socrates on anxiety
+  status: queued
+- slug: letters/buddha-on-burnout
+  type: letter
+  mentor: buddha
+  problem: burnout
+  query: buddha on burnout
+  status: queued
+- slug: letters/tolstoy-on-starting-over
+  type: letter
+  mentor: tolstoy
+  problem: starting-over
+  query: leo tolstoy on starting over
+  status: queued
+- slug: letters/rumi-on-gratitude
+  type: letter
+  mentor: rumi
+  problem: gratitude
+  query: rumi on gratitude
+  status: queued
+- slug: letters/chekhov-on-anxiety
+  type: letter
+  mentor: chekhov
+  problem: anxiety
+  query: anton chekhov on anxiety
+  status: queued
+- slug: letters/confucius-on-anxiety
+  type: letter
+  mentor: confucius
+  problem: anxiety
+  query: confucius on anxiety
+  status: queued
+- slug: facts/dostoevsky
+  type: facts
+  mentor: dostoevsky
+  query: facts about dostoevsky
+  status: queued
+- slug: facts/maimonides
+  type: facts
+  mentor: maimonides
+  query: facts about maimonides
   status: queued

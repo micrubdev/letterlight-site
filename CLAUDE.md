@@ -86,4 +86,4 @@ Then run the `avoid-ai-writing` skill on the prose. Use no em dashes in our own 
   ```
 
 - **Waitlist stats:** run the curl in the skill. The admin token at `~/.config/letterlight/admin_token` stays private; never print it, and don't print email rows unless the user asks for them.
-- **Tests that name real content:** for example, `test/facts.test.js` uses a mentor with no facts page (currently Confucius). Update such tests when you add the page they rely on.
+- **Tests that name real content:** for example, `test/facts.test.js` uses a mentor with no facts page (currently Hillel). Update such tests when you add the page they rely on.

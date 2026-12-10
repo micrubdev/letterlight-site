@@ -839,3 +839,67 @@
   translation: Elizabeth Carter (1758)
   source_url: https://classics.mit.edu/Epictetus/epicench.html
   verified: 2026-12-08
+- id: emerson-peace-but-yourself
+  mentor: emerson
+  text: "Nothing can bring you peace but yourself."
+  work: Self-Reliance
+  location: Essays, First Series (1841)
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Essays:_First_Series/Self-Reliance
+  verified: 2026-12-10
+- id: thoreau-we-change
+  mentor: thoreau
+  text: "Things do not change; we change."
+  work: Walden
+  location: Chapter XVIII, Conclusion
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Walden_(1893)_Thoreau/Chapter_XVIII
+  verified: 2026-12-10
+- id: tolstoy-food-and-comfort
+  mentor: tolstoy
+  text: "'Thank you, Martin Avdéitch,' he said, 'you have given me food and comfort both for soul and body.'"
+  work: Where Love Is, God Is
+  location: Twenty-three Tales
+  translation: Louise and Aylmer Maude (1906)
+  source_url: https://en.wikisource.org/wiki/Twenty-three_Tales/Where_Love_Is,_God_Is
+  verified: 2026-12-10
+- id: socrates-beginning-most-important
+  mentor: socrates
+  text: "You know also that the beginning is the most important part of any work, especially in the case of a young and tender thing; for that is the time at which the character is being formed and the desired impression is more readily taken."
+  work: The Republic
+  location: Book II
+  translation: Benjamin Jowett
+  source_url: https://en.wikisource.org/wiki/The_Republic_of_Plato/Book_2
+  verified: 2026-12-10
+- id: confucius-do-not-fear-to-abandon
+  mentor: confucius
+  text: "When you have faults, do not fear to abandon them."
+  work: Confucian Analects
+  location: Book I, Chapter VIII
+  translation: James Legge (1861)
+  source_url: https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/I
+  verified: 2026-12-10
+- id: hillel-abasement-exaltation
+  mentor: hillel
+  text: "My abasement is my exaltation."
+  work: Sayings of Hillel
+  location: quoted in Encyclopædia Britannica (1911), Hillel
+  translation: Wilhelm Bacher, Encyclopædia Britannica (1911)
+  source_url: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hillel
+  verified: 2026-12-10
+- id: socrates-grasshoppers-forgot-to-eat
+  mentor: socrates
+  text: "And when the Muses came and song appeared they were ravished with delight; and singing always, never thought of eating and drinking, until at last in their forgetfulness they died."
+  work: Phaedrus
+  location: 259
+  translation: Benjamin Jowett
+  source_url: https://en.wikisource.org/wiki/Phaedrus_(Jowett)
+  verified: 2026-12-10
+- id: tolstoy-first-spark
+  mentor: tolstoy
+  text: "Iván Stcherbakóf remembered his old father's command to obey God's law, and quench a fire at the first spark; and if any one does him an injury he now tries not to revenge himself, but rather to set matters right again"
+  work: A Spark Neglected Burns the House
+  location: Twenty-three Tales
+  translation: Louise and Aylmer Maude (1906)
+  source_url: https://en.wikisource.org/wiki/Twenty-three_Tales/A_Spark_Neglected_Burns_the_House
+  verified: 2026-12-10
