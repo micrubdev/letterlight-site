@@ -1,6 +1,6 @@
 ---
 mentor: rumi
-title: "7 facts about Rumi, the Sufi poet"
+title: "Who was Rumi? 7 facts about the Sufi poet"
 description: "Facts about Rumi: where his name comes from, the friend who changed him, how the whirling dance began, and the book he dictated to a disciple, with sources."
 date: 2026-11-26
 facts:

@@ -872,6 +872,11 @@
   mentor: maimonides
   query: facts about maimonides
   status: queued
+- slug: facts/hillel
+  type: facts
+  mentor: hillel
+  query: facts about hillel the elder
+  status: queued
 - slug: letters/thoreau-on-losing-your-job
   type: letter
   mentor: thoreau

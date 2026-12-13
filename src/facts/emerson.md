@@ -1,6 +1,6 @@
 ---
 mentor: emerson
-title: "7 true stories about Ralph Waldo Emerson"
+title: "Ralph Waldo Emerson: 7 interesting facts and true stories"
 description: "True stories about Ralph Waldo Emerson: the pulpit he gave up, a friendship with Carlyle, the house the public rebuilt, and more, each with its source."
 date: 2026-11-26
 facts:

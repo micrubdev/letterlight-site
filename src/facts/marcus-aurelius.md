@@ -1,6 +1,6 @@
 ---
 mentor: marcus-aurelius
-title: "7 true stories about Marcus Aurelius, and one legend"
+title: "Marcus Aurelius fun facts: 7 true stories and a legend"
 description: "True stories about Marcus Aurelius: an emperor's pun on his name, the plank bed he wanted as a boy, remedies from dreams, and one legend, all with sources."
 date: 2026-11-25
 facts:

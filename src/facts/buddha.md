@@ -1,6 +1,6 @@
 ---
 mentor: buddha
-title: "5 facts and 2 legends about the Buddha"
+title: "Facts about the Buddha: 5 facts and 2 legends"
 description: "Facts and legends about the Buddha: born on a journey, six years of fasting, a scholar who called him a myth, and his last meal, with each source given."
 date: 2026-11-26
 facts:

@@ -1,6 +1,6 @@
 ---
 mentor: thoreau
-title: "7 true stories about Henry David Thoreau"
+title: "Henry David Thoreau fun facts: 7 true stories"
 description: "True stories about Henry David Thoreau: the pencil he perfected and quit, a night in jail, his $28 cabin at Walden, and more, each with its source."
 date: 2026-11-26
 facts:
