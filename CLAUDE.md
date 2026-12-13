@@ -74,6 +74,8 @@ Then run the `avoid-ai-writing` skill on the prose. Use no em dashes in our own 
 
 ## Publishing and verifying
 
+- **No new journaling guides.** The user decided this on 2026-11-25 and reconfirmed it on 2026-12-13. The live guides stay. Batches are facts pages first (while mentors without one remain), then letters.
+- **Facts titles** follow searches people actually make (Search Console, 2026-12-13): "X fun facts: N true stories", "Who was X? N facts about ...", "Facts about X: ...". Keep the number accurate even when it is not at the start of the title, because the check only reads a leading number.
 - **Sensitive pages** (`sensitive: true`, or grief, depression, abuse, addiction or self-harm) and flagged pages are never pushed without the user's explicit yes in the conversation. "Continue" is not a yes.
 - **Topics:** after publishing, set the topics to `status: published`. When fewer than 10 rows are still queued, append rows that don't repeat an existing slug or file.
 - **Commit message:** `content: <n> new pages (<slugs>)` with the Co-Authored-By line.

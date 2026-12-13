@@ -865,17 +865,17 @@
 - slug: facts/dostoevsky
   type: facts
   mentor: dostoevsky
-  query: facts about dostoevsky
+  query: dostoevsky fun facts
   status: queued
 - slug: facts/maimonides
   type: facts
   mentor: maimonides
-  query: facts about maimonides
+  query: interesting facts about maimonides
   status: queued
 - slug: facts/hillel
   type: facts
   mentor: hillel
-  query: facts about hillel the elder
+  query: who was hillel the elder
   status: queued
 - slug: letters/thoreau-on-losing-your-job
   type: letter
