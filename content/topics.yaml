@@ -797,13 +797,13 @@
   mentor: maimonides
   problem: procrastination
   query: maimonides on procrastination
-  status: queued
+  status: published
 - slug: letters/confucius-on-burnout
   type: letter
   mentor: confucius
   problem: burnout
   query: confucius on burnout
-  status: queued
+  status: published
 - slug: facts/confucius
   type: facts
   mentor: confucius
@@ -819,49 +819,49 @@
   mentor: buddha
   problem: gratitude
   query: buddha on gratitude
-  status: queued
+  status: published
 - slug: letters/rumi-on-anxiety
   type: letter
   mentor: rumi
   problem: anxiety
   query: rumi on anxiety
-  status: queued
+  status: published
 - slug: letters/socrates-on-anxiety
   type: letter
   mentor: socrates
   problem: anxiety
   query: socrates on anxiety
-  status: queued
+  status: published
 - slug: letters/buddha-on-burnout
   type: letter
   mentor: buddha
   problem: burnout
   query: buddha on burnout
-  status: queued
+  status: published
 - slug: letters/tolstoy-on-starting-over
   type: letter
   mentor: tolstoy
   problem: starting-over
   query: leo tolstoy on starting over
-  status: queued
+  status: published
 - slug: letters/rumi-on-gratitude
   type: letter
   mentor: rumi
   problem: gratitude
   query: rumi on gratitude
-  status: queued
+  status: published
 - slug: letters/chekhov-on-anxiety
   type: letter
   mentor: chekhov
   problem: anxiety
   query: anton chekhov on anxiety
-  status: queued
+  status: published
 - slug: letters/confucius-on-anxiety
   type: letter
   mentor: confucius
   problem: anxiety
   query: confucius on anxiety
-  status: queued
+  status: published
 - slug: facts/dostoevsky
   type: facts
   mentor: dostoevsky
@@ -871,4 +871,58 @@
   type: facts
   mentor: maimonides
   query: facts about maimonides
+  status: queued
+- slug: letters/thoreau-on-losing-your-job
+  type: letter
+  mentor: thoreau
+  problem: losing-your-job
+  query: henry david thoreau on losing your job
+  status: queued
+- slug: letters/lao-tzu-on-losing-your-job
+  type: letter
+  mentor: lao-tzu
+  problem: losing-your-job
+  query: lao tzu on losing your job
+  status: queued
+- slug: letters/maimonides-on-anger
+  type: letter
+  mentor: maimonides
+  problem: anger
+  query: maimonides on anger
+  status: queued
+- slug: letters/hillel-on-procrastination
+  type: letter
+  mentor: hillel
+  problem: procrastination
+  query: hillel the elder on procrastination
+  status: queued
+- slug: letters/confucius-on-fear-of-death
+  type: letter
+  mentor: confucius
+  problem: fear-of-death
+  query: confucius on fear of death
+  status: queued
+- slug: letters/emerson-on-caring-for-a-parent
+  type: letter
+  mentor: emerson
+  problem: caring-for-a-parent
+  query: ralph waldo emerson on caring for an aging parent
+  status: queued
+- slug: letters/tolstoy-on-breakup
+  type: letter
+  mentor: tolstoy
+  problem: breakup
+  query: leo tolstoy on breakup
+  status: queued
+- slug: letters/lao-tzu-on-caring-for-a-parent
+  type: letter
+  mentor: lao-tzu
+  problem: caring-for-a-parent
+  query: lao tzu on caring for an aging parent
+  status: queued
+- slug: letters/chekhov-on-breakup
+  type: letter
+  mentor: chekhov
+  problem: breakup
+  query: anton chekhov on breakup
   status: queued

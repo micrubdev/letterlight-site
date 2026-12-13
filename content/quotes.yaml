@@ -236,7 +236,7 @@
   text: "Life, like a stream of water, is renewed and renewed, Though it wears the appearance of continuity in form."
   work: Masnavi
   location: Book I
-  translation: E. H. Whinfield (1898)
+  translation: Edward Henry Whinfield (1887)
   source_url: https://en.wikisource.org/wiki/Masnavi_I_Ma'navi/Book_I
   verified: 2026-11-22
 - id: marcus-pain-of-anger
@@ -903,3 +903,83 @@
   translation: Louise and Aylmer Maude (1906)
   source_url: https://en.wikisource.org/wiki/Twenty-three_Tales/A_Spark_Neglected_Burns_the_House
   verified: 2026-12-10
+- id: maimonides-conduct-in-his-own-hands
+  mentor: maimonides
+  text: "man's conduct is entirely in his own hands, that no compulsion is exerted, and that no external influence is brought to bear upon him that constrains him to be either virtuous or vicious"
+  work: Eight Chapters on Ethics
+  location: Chapter VIII
+  translation: Joseph I. Gorfinkle (1912)
+  source_url: https://en.wikisource.org/wiki/Eight_chapters_of_Maimonides_on_Ethics/Chapter_VIII
+  verified: 2026-12-13
+- id: confucius-manner-was-easy
+  mentor: confucius
+  text: "When the Master was unoccupied with business, his manner was easy, and he looked pleased."
+  work: Analects
+  location: Book VII, Chapter 4
+  translation: James Legge (1861)
+  source_url: https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/VII
+  verified: 2026-12-13
+- id: buddha-health-greatest-gift
+  mentor: buddha
+  text: "Health is the greatest of gifts, contentedness the best riches; trust is the best of relationships, Nirvana the highest happiness."
+  work: Dhammapada
+  location: Verse 204
+  translation: F. Max Müller (1881)
+  source_url: https://en.wikisource.org/wiki/Dhammapada_(Muller)
+  verified: 2026-12-13
+- id: rumi-loss-and-gain
+  mentor: rumi
+  text: "Our wakefulness fetters our spirits, Then our souls are a prey to divers whims, Thoughts of loss and gain and fears of misery."
+  work: Masnavi
+  location: Book I
+  translation: Edward Henry Whinfield (1887)
+  source_url: https://en.wikisource.org/wiki/Masnavi_I_Ma'navi/Book_I
+  verified: 2026-12-13
+- id: socrates-know-myself
+  mentor: socrates
+  text: "I must first know myself, as the Delphian inscription says; to be curious about that which is not my concern, while I am still in ignorance of my own self, would be ridiculous."
+  work: Plato, Phaedrus
+  location: 229e–230a
+  translation: Benjamin Jowett
+  source_url: https://en.wikisource.org/wiki/Phaedrus_(Jowett)
+  verified: 2026-12-13
+- id: buddha-happiness-higher-than-rest
+  mentor: buddha
+  text: "There is no fire like passion; there is no losing throw like hatred; there is no pain like this body; there is no happiness higher than rest."
+  work: Dhammapada
+  location: Verse 202
+  translation: F. Max Müller (1881)
+  source_url: https://en.wikisource.org/wiki/Dhammapada_(Muller)
+  verified: 2026-12-13
+- id: tolstoy-found-real-happiness
+  mentor: tolstoy
+  text: "My old man and I lived for fifty years seeking happiness and not finding it; and it is only now, these last two years, since we had nothing left and have lived as labourers, that we have found real happiness, and we wish for nothing better than our present lot."
+  work: Ilyás
+  location: Twenty-three Tales
+  translation: Louise and Aylmer Maude (1906)
+  source_url: https://en.wikisource.org/wiki/Twenty-three_Tales/Ilyás
+  verified: 2026-12-13
+- id: rumi-thanks-increases-blessings
+  mentor: rumi
+  text: "Exertion is giving thanks for God's blessings; Think ye that your fatalism gives such thanks? Giving thanks for blessings increases blessings, But fatalism snatches those blessings from your hands."
+  work: Masnavi
+  location: Book I, the Lion and the Beasts
+  translation: Edward Henry Whinfield (1887)
+  source_url: https://en.wikisource.org/wiki/Masnavi_I_Ma'navi/Book_I
+  verified: 2026-12-13
+- id: chekhov-so-it-sounds-now
+  mentor: chekhov
+  text: "So it must have sounded when there was no Yalta, no Oreanda here; so it sounds now, and it will sound as indifferently and monotonously when we are all no more."
+  work: The Lady with the Dog
+  location: Part II
+  translation: Constance Garnett (1917)
+  source_url: https://en.wikisource.org/wiki/The_Tales_of_Chekhov/Volume_3/The_Lady_with_the_Dog
+  verified: 2026-12-13
+- id: confucius-neither-anxiety-nor-fear
+  mentor: confucius
+  text: "When internal examination discovers nothing wrong, what is there to be anxious about, what is there to fear?"
+  work: Analects
+  location: Book XII, Chapter 4
+  translation: James Legge (1861)
+  source_url: https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/XII
+  verified: 2026-12-13
