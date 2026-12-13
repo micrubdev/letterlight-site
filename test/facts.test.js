@@ -21,7 +21,13 @@ for (const id of ['epictetus', 'seneca']) {
     assert.match(read(`letters/${id}-on-losing-your-job/index.html`), new RegExp(`href="/facts/${id}/"`));
   });
 }
-test('mentors without a facts page get no facts link', () => assert.doesNotMatch(read('mentors/hillel/index.html'), /href="\/facts\/hillel\//));
+test('mentor pages link to a facts page only when one exists', () => {
+  for (const m of fs.readdirSync('_site/mentors')) {
+    const link = new RegExp(`href="/facts/${m}/`);
+    if (fs.existsSync(`src/facts/${m}.md`)) assert.match(read(`mentors/${m}/index.html`), link);
+    else assert.doesNotMatch(read(`mentors/${m}/index.html`), link);
+  }
+});
 test('facts index, sitemap and feed list the facts pages', () => {
   for (const f of ['facts/index.html', 'sitemap.xml', 'feed.xml']) for (const id of ['epictetus', 'seneca']) assert.ok(read(f).includes(`/facts/${id}/`), `${f} ${id}`);
 });

@@ -12,7 +12,7 @@ export { normalize, wordCount, shingles, jaccard };
 export const LIMITS = { titleMax: 60, descMin: 120, descMax: 160, wordsMin: 600, wordsMax: 1100, guideMin: 15, guideMax: 30, factsMin: 5, factsMax: 8, factWordsMin: 20, factWordsMax: 130, similarMax: 0.35, perDay: 10, signoffMax: 40, signatureMax: 30, salutationMax: 15, closingMin: 6 };
 
 // One-day exceptions to perDay, each approved by the user for that date only.
-const PER_DAY_EXCEPTIONS = { '2026-11-25': 15 }; // 5 app feature pages, "publish now"
+const PER_DAY_EXCEPTIONS = { '2026-11-25': 15, '2026-12-13': 20 }; // 11-25: 5 app feature pages, "publish now"; 12-13: second batch, user "publish 10,appproved"
 
 const isLetter = (p) => p.split(path.sep).join('/').includes('/letters/');
 const isFacts = (p) => p.split(path.sep).join('/').includes('/facts/');

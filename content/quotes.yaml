@@ -983,3 +983,59 @@
   translation: James Legge (1861)
   source_url: https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/XII
   verified: 2026-12-13
+- id: thoreau-so-called-comforts
+  mentor: thoreau
+  text: "Most of the luxuries, and many of the so-called comforts of life, are not only not indispensable, but positive hindrances to the elevation of mankind."
+  work: Walden
+  location: Chapter I, "Economy"
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Walden_(1893)_Thoreau/Chapter_I
+  verified: 2026-12-13
+- id: laotzu-who-knows-to-stop
+  mentor: lao-tzu
+  text: "Who is content Needs fear no shame. Who knows to stop Incurs no blame."
+  work: Tao Te Ching
+  location: Chapter 44
+  translation: James Legge (1891)
+  source_url: https://en.wikisource.org/wiki/Tâo_Teh_King
+  verified: 2026-12-13
+- id: maimonides-gentleness-is-the-mean
+  mentor: maimonides
+  text: "Gentleness is the mean between irascibility and insensibility to shame and disgrace"
+  work: Eight Chapters on Ethics
+  location: Chapter IV
+  translation: Joseph I. Gorfinkle (1912)
+  source_url: https://en.wikisource.org/wiki/Eight_chapters_of_Maimonides_on_Ethics/Chapter_IV
+  verified: 2026-12-13
+- id: hillel-say-not-when-i-am-free
+  mentor: hillel
+  text: "Say not: When I am free from other occupations I shall study; for may be thou shalt never at all be free"
+  work: Pirkei Avot (Ethics of the Fathers)
+  location: Aboth ii. 4
+  translation: Wilhelm Bacher, Encyclopædia Britannica (1911)
+  source_url: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hillel
+  verified: 2026-12-13
+- id: confucius-while-you-do-not-know-life
+  mentor: confucius
+  text: "While you do not know life, how can you know about death?"
+  work: Analects
+  location: Book XI, Chapter 11
+  translation: James Legge (1861)
+  source_url: https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/XI
+  verified: 2026-12-13
+- id: emerson-love-and-you-shall-be-loved
+  mentor: emerson
+  text: "Love, and you shall be loved. All love is mathematically just, as much as the two sides of an algebraic equation."
+  work: Compensation
+  location: Essays, First Series (1841)
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Essays:_First_Series/Compensation
+  verified: 2026-12-13
+- id: tolstoy-romance-of-our-marriage
+  mentor: tolstoy
+  text: "That day ended the romance of our marriage; the old feeling became a precious irrecoverable remembrance; but a new feeling of love for my children and the father of my children laid the foundation of a new life and a quite different happiness"
+  work: Family Happiness
+  location: Part II, closing lines
+  translation: Louise and Aylmer Maude
+  source_url: https://en.wikisource.org/wiki/Family_Happiness/2
+  verified: 2026-12-13
