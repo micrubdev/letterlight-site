@@ -26,7 +26,7 @@ I ask you to think slowly about this order, because it contains the cure. The mo
 
 There is a second point, which concerns the nature of the two kinds of desire. The need for bread has a limit. When you have eaten enough, the body says so, and the desire stops. The desire for extras has no such limit. The man who has silver dishes wishes they were gold, and when he has gold he hears of somebody who eats from sapphire. If you wait to be grateful until that desire is satisfied, you are waiting at the bank of a river for all the water to go by.
 
-I do not write this from a life without losses. My brother, who traded in gems and supported our family, was lost at sea, and our fortune was lost with him. I was ill for a long time afterward. I would never tell a person in grief to be cheerful and count his blessings. Grief has its own season, and it must be respected. But illness does correct our accounts. Any physician has seen it: the patient who could not eat for a week asks for bread, and nobody at that bedside is thinking about emeralds.
+I do not write this from a life without losses. My brother and I traded in gems together. He was lost at sea, and our family's fortune was lost with him. In those same early years in Egypt I was severely ill. I would never tell a person in grief to be cheerful and count his blessings. Grief has its own season, and it must be respected. But illness does correct our accounts. Any physician has seen it: the patient who could not eat for a week asks for bread, and nobody at that bedside is thinking about emeralds.
 
 Here, then, is the treatment.
 

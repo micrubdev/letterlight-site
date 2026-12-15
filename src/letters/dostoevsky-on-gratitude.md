@@ -22,7 +22,7 @@ I do not believe that hearts dry up. I believe they fall asleep, and I will tell
 
 I was twenty-eight. I had been arrested with others for talking about forbidden ideas, and one December morning we were driven to a square in Petersburg and told that our lives were over. We had some minutes to think about that. Then a new paper was read out. We were to live after all. We would go to Siberia.
 
-To Siberia! To prison and hard labour, in the cold, for years. And I tell you that the thought of simply being alive, of having hours and days still in front of me, was greater than all of it. I had wasted so much time before that. I had lost it in idleness, in mistakes, in wounded vanity. Nothing in the world had changed between one minute and the next except that I could see what it was worth.
+To Siberia! To prison and hard labour, in the cold, for years. And I tell you that the thought of simply being alive, of having hours and days still in front of me, was greater than all of it. I had wasted so much time before that. I had lost it in idleness, in mistakes, in not knowing how to live. Nothing in the world had changed between one minute and the next except that I could see what it was worth.
 
 I wish I could say that I went on seeing it. I am obliged to be honest with you. I became irritable again. I worried about money, and I lost my temper over trifles. A person cannot live every hour as if he had just stepped down from that place. But I never entirely forgot that it was possible, and later I tried to put it into a book.
 

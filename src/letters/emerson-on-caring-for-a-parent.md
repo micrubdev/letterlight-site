@@ -18,7 +18,7 @@ Dear friend,
 
 You write that you are caring for your aging mother. She has moved into your house, and the days have narrowed around her needs: meals, medicines, appointments, the same questions asked again and again. You love her. But you are tired, and some nights you feel you have disappeared into this duty. You ask whether there is anything to sustain you.
 
-My own mother lived in my house in Concord for many years, until the end of her life. So I write as one who has shared a roof with an aging parent, though I will not pretend my circumstances were the same as yours.
+My own mother moved to Concord with my wife and me when we set up house there, and she was eighty-five when she died. So I write as one who has shared a roof with an aging parent, though I will not pretend my circumstances were the same as yours.
 
 I have long believed in a law of compensation. Every act, good or ill, brings its own return, sooner or later. Love is repaid, and its books balance more exactly than we suppose. The care you give is not lost. It returns, though not always in the form or at the time you expect.
 

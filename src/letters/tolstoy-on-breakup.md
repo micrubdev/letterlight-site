@@ -20,7 +20,7 @@ You write that your relationship has ended. The romance that once filled your da
 
 I wrote a short novel when I was young called Family Happiness. It is told by a young woman named Masha, who marries an older man and lives through the first wild joy of love, then its cooling, its quarrels and misunderstandings. At the end she sees that the first passion of her marriage will not come back. She keeps it as a treasured memory. Then she finds something else growing in its place: love for her children and a calmer love for her husband, and with it another kind of happiness.
 
-I wrote that story not long after I had broken off a courtship of my own, and I think I was trying to understand what love becomes when its first fire dies down.
+I wrote that story not long after a courtship of my own had ended badly, and I think I was trying to understand what love becomes when its first fire dies down.
 
 Your situation is not Masha's. Her marriage continued while the romance ended. Yours has ended altogether. But I think there is something in her story for you too.
 
