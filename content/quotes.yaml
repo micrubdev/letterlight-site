@@ -1039,3 +1039,83 @@
   translation: Louise and Aylmer Maude
   source_url: https://en.wikisource.org/wiki/Family_Happiness/2
   verified: 2026-12-13
+- id: laotzu-three-precious-things
+  mentor: lao-tzu
+  text: "But I have three precious things which I prize and hold fast. The first is gentleness; the second is economy; and the third is shrinking from taking precedence of others."
+  work: Tao Te Ching
+  location: Chapter 67
+  translation: James Legge (1891)
+  source_url: https://en.wikisource.org/wiki/Tâo_Teh_King
+  verified: 2026-12-15
+- id: chekhov-when-you-love
+  mentor: chekhov
+  text: "I understood that when you love you must either, in your reasonings about that love, start from what is highest, from what is more important than happiness or unhappiness, sin or virtue in their accepted meaning, or you must not reason at all."
+  work: About Love
+  location: The Tales of Chekhov, Volume 5
+  translation: Constance Garnett (1918)
+  source_url: https://en.wikisource.org/wiki/The_Tales_of_Chekhov/Volume_5/About_Love
+  verified: 2026-12-15
+- id: dostoevsky-avoid-fear-too
+  mentor: dostoevsky
+  text: "Avoid fear, too, though fear is only the consequence of every sort of falsehood. Never be frightened at your own faint-heartedness in attaining love."
+  work: The Brothers Karamazov
+  location: Book II, Chapter 4
+  translation: Constance Garnett (1912)
+  source_url: https://en.wikisource.org/wiki/The_Brothers_Karamazov/Book_II/Chapter_4
+  verified: 2026-12-15
+- id: buddha-nor-ever-envy-others
+  mentor: buddha
+  text: "Let him not despise what he has received, nor ever envy others: a mendicant who envies others does not obtain peace of mind."
+  work: Dhammapada
+  location: Verse 365
+  translation: F. Max Müller (1881)
+  source_url: https://en.wikisource.org/wiki/Dhammapada_(Muller)
+  verified: 2026-12-15
+- id: rumi-son-of-time-present
+  mentor: rumi
+  text: "O comrade, the Sufi is 'the son of time present.'"
+  work: Masnavi
+  location: Book I, the first story
+  translation: Edward Henry Whinfield (1887)
+  source_url: https://en.wikisource.org/wiki/Masnavi_I_Ma'navi/Book_I
+  verified: 2026-12-15
+- id: chekhov-unworthy-of-the-human-heart
+  mentor: chekhov
+  text: "Time will pass and Kirilov's sorrow, but this conviction, unjust and unworthy of the human heart, will not pass, but will remain in the doctor's mind until the grave."
+  work: Enemies
+  location: The Bet and Other Stories
+  translation: S. S. Koteliansky and John Middleton Murry (1915)
+  source_url: https://en.wikisource.org/wiki/The_Bet_and_Other_Stories/Enemies
+  verified: 2026-12-15
+- id: dostoevsky-life-is-paradise
+  mentor: dostoevsky
+  text: "life is paradise, and we are all in paradise, but we won't see it; if we would, we should have heaven on earth the next day."
+  work: The Brothers Karamazov
+  location: Book VI, Chapter 1
+  translation: Constance Garnett (1912)
+  source_url: https://en.wikisource.org/wiki/The_Brothers_Karamazov/Book_VI/Chapter_1
+  verified: 2026-12-15
+- id: maimonides-more-necessary-cheaper
+  mentor: maimonides
+  text: "The more necessary a thing is for living beings, the more easily it is found and the cheaper it is"
+  work: The Guide for the Perplexed
+  location: Part III, Chapter XII
+  translation: Michael Friedländer (1904)
+  source_url: https://en.wikisource.org/wiki/The_Guide_for_the_Perplexed_(Friedlander)/Part_III/Chapters
+  verified: 2026-12-15
+- id: tolstoy-coveted-not
+  mentor: tolstoy
+  text: "They had what was their own, and coveted not what others had produced."
+  work: A Grain as Big as a Hen's Egg
+  location: Twenty-three Tales
+  translation: Louise and Aylmer Maude (1906)
+  source_url: https://en.wikisource.org/wiki/Twenty-three_Tales/A_Grain_as_Big_as_a_Hen's_Egg
+  verified: 2026-12-15
+- id: thoreau-through-each-others-eyes
+  mentor: thoreau
+  text: "Could a greater miracle take place than for us to look through each other's eyes for an instant?"
+  work: Walden
+  location: Chapter I, "Economy"
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Walden_(1893)_Thoreau/Chapter_I
+  verified: 2026-12-15

@@ -924,64 +924,124 @@
   mentor: lao-tzu
   problem: caring-for-a-parent
   query: lao tzu on caring for an aging parent
-  status: queued
+  status: published
 - slug: letters/chekhov-on-breakup
   type: letter
   mentor: chekhov
   problem: breakup
   query: anton chekhov on breakup
-  status: queued
+  status: published
 - slug: letters/dostoevsky-on-anxiety
   type: letter
   mentor: dostoevsky
   problem: anxiety
   query: fyodor dostoevsky on anxiety
-  status: queued
+  status: published
 - slug: letters/buddha-on-envy
   type: letter
   mentor: buddha
   problem: envy
   query: the buddha on envy
-  status: queued
+  status: published
 - slug: letters/rumi-on-procrastination
   type: letter
   mentor: rumi
   problem: procrastination
   query: rumi on procrastination
-  status: queued
+  status: published
 - slug: letters/chekhov-on-anger
   type: letter
   mentor: chekhov
   problem: anger
   query: anton chekhov on anger
-  status: queued
+  status: published
 - slug: letters/dostoevsky-on-gratitude
   type: letter
   mentor: dostoevsky
   problem: gratitude
   query: fyodor dostoevsky on gratitude
-  status: queued
+  status: published
 - slug: letters/maimonides-on-gratitude
   type: letter
   mentor: maimonides
   problem: gratitude
   query: maimonides on gratitude
-  status: queued
+  status: published
 - slug: letters/tolstoy-on-envy
   type: letter
   mentor: tolstoy
   problem: envy
   query: leo tolstoy on envy
-  status: queued
+  status: published
 - slug: letters/thoreau-on-caring-for-a-parent
   type: letter
   mentor: thoreau
   problem: caring-for-a-parent
   query: henry david thoreau on caring for an aging parent
-  status: queued
+  status: published
 - slug: letters/hillel-on-anxiety
   type: letter
   mentor: hillel
   problem: anxiety
   query: hillel the elder on anxiety
+  status: queued
+- slug: letters/dostoevsky-on-starting-over
+  type: letter
+  mentor: dostoevsky
+  problem: starting-over
+  query: fyodor dostoevsky on starting over
+  status: queued
+- slug: letters/buddha-on-loneliness
+  type: letter
+  mentor: buddha
+  problem: loneliness
+  query: the buddha on loneliness
+  status: queued
+- slug: letters/confucius-on-breakup
+  type: letter
+  mentor: confucius
+  problem: breakup
+  query: confucius on breakup
+  status: queued
+- slug: letters/rumi-on-envy
+  type: letter
+  mentor: rumi
+  problem: envy
+  query: rumi on envy
+  status: queued
+- slug: letters/socrates-on-starting-over
+  type: letter
+  mentor: socrates
+  problem: starting-over
+  query: socrates on starting over
+  status: queued
+- slug: letters/tolstoy-on-procrastination
+  type: letter
+  mentor: tolstoy
+  problem: procrastination
+  query: leo tolstoy on procrastination
+  status: queued
+- slug: letters/chekhov-on-starting-over
+  type: letter
+  mentor: chekhov
+  problem: starting-over
+  query: anton chekhov on starting over
+  status: queued
+- slug: letters/buddha-on-procrastination
+  type: letter
+  mentor: buddha
+  problem: procrastination
+  query: the buddha on procrastination
+  status: queued
+- slug: letters/confucius-on-losing-your-job
+  type: letter
+  mentor: confucius
+  problem: losing-your-job
+  query: confucius on losing your job
+  status: queued
+- slug: letters/maimonides-on-starting-over
+  type: letter
+  mentor: maimonides
+  problem: starting-over
+  query: maimonides on starting over
   status: queued
