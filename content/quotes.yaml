@@ -1119,3 +1119,83 @@
   translation: null
   source_url: https://en.wikisource.org/wiki/Walden_(1893)_Thoreau/Chapter_I
   verified: 2026-12-15
+- id: hillel-ask-as-many-questions
+  mentor: hillel
+  text: "ask as many questions as it pleases thee"
+  work: Talmud, Shabbat 31a, retold in Hebrew Tales
+  location: The Conquest of Meekness; or, the Wager
+  translation: Hyman Hurwitz (1826)
+  source_url: https://en.wikisource.org/wiki/Hebrew_tales;_selected_and_translated_from_the_writings_of_the_ancient_Hebrew_sages
+  verified: 2026-12-17
+- id: dostoevsky-gradual-renewal
+  mentor: dostoevsky
+  text: "But that is the beginning of a new story—the story of the gradual renewal of a man, the story of his gradual regeneration, of his passing from one world into another, of his initiation into a new unknown life."
+  work: Crime and Punishment
+  location: Epilogue, Chapter II
+  translation: Constance Garnett (1914)
+  source_url: https://en.wikisource.org/wiki/Crime_and_Punishment/Epilogue
+  verified: 2026-12-17
+- id: buddha-prudent-companion
+  mentor: buddha
+  text: "If a man find a prudent companion who walks with him, is wise, and lives soberly, he may walk with him, overcoming all dangers, happy, but considerate."
+  work: Dhammapada
+  location: Verse 328
+  translation: F. Max Müller (1881)
+  source_url: https://en.wikisource.org/wiki/Dhammapada_(Muller)
+  verified: 2026-12-17
+- id: confucius-pine-and-cypress
+  mentor: confucius
+  text: "When the year becomes cold, then we know how the pine and the cypress are the last to lose their leaves."
+  work: Analects
+  location: Book IX, Chapter 27
+  translation: James Legge (1861)
+  source_url: https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/IX
+  verified: 2026-12-17
+- id: rumi-pitcher-of-the-covetous
+  mentor: rumi
+  text: "The pitcher of the desire of the covetous never fills, The oyster-shell fills not with pearls till it is content"
+  work: Masnavi
+  location: Book I, Prologue
+  translation: Edward Henry Whinfield (1887)
+  source_url: https://en.wikisource.org/wiki/Masnavi_I_Ma'navi/Book_I
+  verified: 2026-12-17
+- id: socrates-compose-music
+  mentor: socrates
+  text: "In the course of my life I have often had intimations in dreams ‘that I should compose music.’"
+  work: Plato, Phaedo
+  location: 60e
+  translation: Benjamin Jowett
+  source_url: https://en.wikisource.org/wiki/Phaedo_(Jowett)
+  verified: 2026-12-17
+- id: tolstoy-holiday-comes-without-waiting
+  mentor: tolstoy
+  text: "We may be thankful the holiday comes without waiting for us, or however hard we worked we should never be ready for it."
+  work: Two Old Men
+  location: Twenty-three Tales
+  translation: Louise and Aylmer Maude (1906)
+  source_url: https://en.wikisource.org/wiki/Twenty-three_Tales/Two_Old_Men
+  verified: 2026-12-17
+- id: chekhov-plant-a-new-garden
+  mentor: chekhov
+  text: "We'll plant a new garden, finer than this, and you'll see it, and you'll understand, and deep joy, gentle joy will sink into your soul, like the evening sun, and you'll smile, mother!"
+  work: The Cherry Orchard
+  location: Act III (Anya)
+  translation: Julius West (1916)
+  source_url: https://en.wikisource.org/wiki/The_Cherry_Orchard/Act_III
+  verified: 2026-12-17
+- id: buddha-does-not-rouse-himself
+  mentor: buddha
+  text: "He who does not rouse himself when it is time to rise, who, though young and strong, is full of sloth, whose will and thought are weak, that lazy and idle man will never find the way to knowledge."
+  work: Dhammapada
+  location: Verse 280
+  translation: F. Max Müller (1881)
+  source_url: https://en.wikisource.org/wiki/Dhammapada_(Muller)
+  verified: 2026-12-17
+- id: confucius-fit-myself-for-one
+  mentor: confucius
+  text: "A man should say, I am not concerned that I have no place, I am concerned how I may fit myself for one. I am not concerned that I am not known, I seek to be worthy to be known."
+  work: Analects
+  location: Book IV, Chapter 14
+  translation: James Legge (1861)
+  source_url: https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/IV
+  verified: 2026-12-17
