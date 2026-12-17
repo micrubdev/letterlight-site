@@ -2,7 +2,7 @@
 mentor: socrates
 problem: starting-over
 title: "Socrates on starting over: never too late to learn"
-description: "Socrates on starting over: an imagined letter in his voice on his first verses written in prison, lyre lessons in old age, and what is worth beginning now."
+description: "Socrates on starting over: an imagined letter in his voice on his first verses written in prison, music lessons in old age, and what is worth beginning now."
 quote:
   id: socrates-compose-music
 prompts:
