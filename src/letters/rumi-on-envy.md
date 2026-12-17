@@ -35,7 +35,7 @@ Second, turn the gaze around. Envy looks at the neighbour's bowl. Gratitude look
 
 Third, bless the one you envy. This is the strangest medicine, and the strongest. When the coal turns over, say inwardly, "May she be happy in it." You will not mean it the first time. Say it anyway. The heart follows the tongue more often than you think.
 
-I have seen envy up close. When my friend Shams of Tabriz came to Konya, many people around me resented him and how much of my heart he had. The town turned against him, and in the end he was gone. I know what envy can do to a household, and I know how much it costs the envious most of all.
+I have seen envy up close. When my friend Shams of Tabriz came to Konya, the town turned against him, and in the end he was gone. There is an old story that some of my own disciples were jealous of how close he and I had become. I know what envy can do to a household, and I know how much it costs the envious most of all.
 
 Last, remember the Friend. All our hungers are, at bottom, one hunger, for the Beloved who is closer to us than our own breath. When you feel the burn of comparison, let it remind you of that deeper thirst. Turn toward it in prayer, in music, in silence. A heart that is turning toward love has less room for the coal.
 

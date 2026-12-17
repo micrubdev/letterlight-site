@@ -23,7 +23,7 @@ First, who decided how old a beginner must be? Was it a wise man, someone who ha
 
 Let me tell you about some of my own late beginnings.
 
-When I was already old, I took lessons on the lyre from a music master named Connus. The boys who were his pupils laughed at me, and they called him the teacher of old men. I let them laugh. I wanted to learn, and the laughter of boys cost me nothing.
+When I was already old, I took music lessons from Connus, a harp-player. The boys who were his pupils laughed at me, and they called him the teacher of old men. I let them laugh. I wanted to learn, and the laughter of boys cost me nothing.
 
 And there is something stranger still. In my last days, as I waited in prison for my sentence to be carried out, I began to write poetry. I had never written a line of verse in my life. My friends were astonished. One of them told me that the poet Evenus had been asking why I, of all people, was now turning the fables of Aesop into verse and composing a hymn to Apollo.
 

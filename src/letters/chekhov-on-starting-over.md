@@ -28,7 +28,7 @@ I have been asked many times whether that is a happy ending or a sad one. I call
 
 The orchard is really gone. Anya cannot bring it back, and she is not pretending she can. But she is young, and she understands something the older people have forgotten: that when one garden is lost, you find another piece of ground and begin to dig.
 
-I had to start over more than once myself. When I was a young man my father's shop failed, and the family fled to Moscow, and for years I supported them by writing comic stories for small magazines while studying medicine. Later, when my lungs began to fail, the doctors sent me south to Yalta. I did not much like Yalta. It was dusty and full of idle people. But I built a small house there on the edge of town, and I planted a garden. In the mornings I was out among the roses, crouching on my heels with my sulphur and my weeds. It was not the old life. But it was a life, and the roses did not care that I had not wanted to come.
+I had to start over more than once myself. When I was sixteen my father went bankrupt and fled to Moscow with the family, leaving me behind to finish school. Later, as a medical student, I supported them all by writing comic sketches for small magazines. Later, when my lungs began to fail, the doctors sent me south to Yalta. I did not much like Yalta. It was dusty and full of idle people. But I built a small house there on the edge of town, and I planted a garden. In the mornings I was out among the roses, crouching on my heels with my sulphur and my weeds. It was not the old life. But it was a life, and the roses did not care that I had not wanted to come.
 
 So here is my advice, as a doctor and as a man who has planted gardens in places he did not choose.
 
