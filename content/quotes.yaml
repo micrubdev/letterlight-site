@@ -1279,3 +1279,83 @@
   translation: Edward Henry Whinfield (1887)
   source_url: https://en.wikisource.org/wiki/Masnavi_I_Ma'navi/Book_III
   verified: 2026-12-19
+- id: socrates-everlasting-possession-of-the-good
+  mentor: socrates
+  text: "may be described generally as the love of the everlasting possession of the good"
+  work: Plato, Symposium
+  location: 206a, Diotima to Socrates
+  translation: Benjamin Jowett
+  source_url: https://en.wikisource.org/wiki/Symposium_(Jowett)
+  verified: 2026-12-21
+- id: socrates-virtue-not-given-by-money
+  mentor: socrates
+  text: "I tell you that virtue is not given by money, but that from virtue comes money and every other good of man, public as well as private."
+  work: Plato, Apology
+  location: 30a–b
+  translation: Benjamin Jowett
+  source_url: https://en.wikisource.org/wiki/Apology_(Jowett)
+  verified: 2026-12-21
+- id: buddha-world-as-a-bubble
+  mentor: buddha
+  text: "Look upon the world as a bubble, look upon it as a mirage: the king of death does not see him who thus looks down upon the world."
+  work: Dhammapada
+  location: Verse 170
+  translation: F. Max Müller (1881)
+  source_url: https://en.wikisource.org/wiki/Dhammapada_(Muller)
+  verified: 2026-12-21
+- id: buddha-reveres-the-aged
+  mentor: buddha
+  text: "He who always greets and constantly reveres the aged, four things will increase to him, viz. life, beauty, happiness, power."
+  work: Dhammapada
+  location: Verse 109
+  translation: F. Max Müller (1881)
+  source_url: https://en.wikisource.org/wiki/Dhammapada_(Muller)
+  verified: 2026-12-21
+- id: hillel-strive-thyself-to-be-a-man
+  mentor: hillel
+  text: "where no men are, there strive thyself to be a man"
+  work: Pirkei Avot (Ethics of the Fathers)
+  location: Aboth ii. 5
+  translation: Wilhelm Bacher, Encyclopædia Britannica (1911)
+  source_url: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hillel
+  verified: 2026-12-21
+- id: hillel-life-of-the-world-to-come
+  mentor: hillel
+  text: "He who has acquired the words of doctrine has acquired the life of the world to come"
+  work: Pirkei Avot (Ethics of the Fathers)
+  location: Aboth ii. 7
+  translation: Wilhelm Bacher, Encyclopædia Britannica (1911)
+  source_url: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hillel
+  verified: 2026-12-21
+- id: dostoevsky-working-for-himself
+  mentor: dostoevsky
+  text: "he is working for himself, he is working with a rational object, and it makes it much easier for him than for the convict working at forced labour which is completely useless to himself."
+  work: The House of the Dead
+  location: Part I, Chapter 2
+  translation: Constance Garnett (1920 edition)
+  source_url: https://en.wikisource.org/wiki/The_House_of_the_Dead/Part_1/Chapter_2
+  verified: 2026-12-21
+- id: dostoevsky-why-do-we-quarrel
+  mentor: dostoevsky
+  text: "My dear ones, why do we quarrel, try to outshine each other and keep grudges against each other?"
+  work: The Brothers Karamazov
+  location: Book VI, Chapter 1
+  translation: Constance Garnett (1912)
+  source_url: https://en.wikisource.org/wiki/The_Brothers_Karamazov/Book_VI/Chapter_1
+  verified: 2026-12-21
+- id: chekhov-a-hundred-senses
+  mentor: chekhov
+  text: "Perhaps a man has a hundred senses, and when he dies only the five known to us are destroyed and the remaining ninety-five are left alive."
+  work: The Cherry Orchard
+  location: Act II (Trofimov)
+  translation: Julius West (1916)
+  source_url: https://en.wikisource.org/wiki/The_Cherry_Orchard/Act_II
+  verified: 2026-12-21
+- id: maimonides-man-requires-friends
+  mentor: maimonides
+  text: "It is well known that man requires friends all his lifetime."
+  work: The Guide for the Perplexed
+  location: Part III, Chapter XLIX
+  translation: Michael Friedländer (1904)
+  source_url: https://en.wikisource.org/wiki/The_Guide_for_the_Perplexed_(Friedlander)/Part_III/Chapters
+  verified: 2026-12-21
