@@ -12,6 +12,11 @@
   { "id": "anger", "name": "Anger", "query": "how to control anger", "sensitive": false, "abuse": false },
   { "id": "starting-over", "name": "Starting over", "query": "how to start over in life", "sensitive": false, "abuse": false },
   { "id": "caring-for-a-parent", "name": "Caring for an ageing parent", "query": "caregiver stress caring for a parent", "sensitive": false, "abuse": false },
+  { "id": "love", "name": "Love", "query": "how to love someone well", "sensitive": false, "abuse": false },
+  { "id": "friendship", "name": "Friendship", "query": "how to deal with a friendship ending", "sensitive": false, "abuse": false },
+  { "id": "forgiveness", "name": "Forgiveness", "query": "how to forgive someone who hurt you", "sensitive": false, "abuse": false },
+  { "id": "overthinking", "name": "Overthinking", "query": "how to stop overthinking", "sensitive": false, "abuse": false },
+  { "id": "regret", "name": "Regret", "query": "how to deal with regret", "sensitive": false, "abuse": false },
   { "id": "depression", "name": "Depression", "query": "what to do when you feel depressed", "sensitive": true, "abuse": false },
   { "id": "addiction", "name": "Addiction", "query": "how to stop an addiction", "sensitive": true, "abuse": false },
   { "id": "abuse", "name": "Abuse at home", "query": "how to leave an abusive relationship", "sensitive": true, "abuse": true }

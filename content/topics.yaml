@@ -1243,3 +1243,453 @@
   problem: losing-your-job
   query: fyodor dostoevsky on losing your job
   status: queued
+- slug: letters/rumi-on-love
+  type: letter
+  mentor: rumi
+  problem: love
+  query: rumi on love
+  status: queued
+- slug: letters/dostoevsky-on-love
+  type: letter
+  mentor: dostoevsky
+  problem: love
+  query: fyodor dostoevsky on love
+  status: queued
+- slug: letters/marcus-aurelius-on-love
+  type: letter
+  mentor: marcus-aurelius
+  problem: love
+  query: marcus aurelius on love
+  status: queued
+- slug: letters/buddha-on-love
+  type: letter
+  mentor: buddha
+  problem: love
+  query: the buddha on love
+  status: queued
+- slug: letters/socrates-on-love
+  type: letter
+  mentor: socrates
+  problem: love
+  query: socrates on love
+  status: queued
+- slug: letters/tolstoy-on-love
+  type: letter
+  mentor: tolstoy
+  problem: love
+  query: leo tolstoy on love
+  status: queued
+- slug: letters/confucius-on-love
+  type: letter
+  mentor: confucius
+  problem: love
+  query: confucius on love
+  status: queued
+- slug: letters/lao-tzu-on-love
+  type: letter
+  mentor: lao-tzu
+  problem: love
+  query: lao tzu on love
+  status: queued
+- slug: letters/emerson-on-love
+  type: letter
+  mentor: emerson
+  problem: love
+  query: ralph waldo emerson on love
+  status: queued
+- slug: letters/chekhov-on-love
+  type: letter
+  mentor: chekhov
+  problem: love
+  query: anton chekhov on love
+  status: queued
+- slug: letters/seneca-on-love
+  type: letter
+  mentor: seneca
+  problem: love
+  query: seneca on love
+  status: queued
+- slug: letters/epictetus-on-love
+  type: letter
+  mentor: epictetus
+  problem: love
+  query: epictetus on love
+  status: queued
+- slug: letters/maimonides-on-love
+  type: letter
+  mentor: maimonides
+  problem: love
+  query: maimonides on love
+  status: queued
+- slug: letters/hillel-on-love
+  type: letter
+  mentor: hillel
+  problem: love
+  query: hillel the elder on love
+  status: queued
+- slug: letters/thoreau-on-love
+  type: letter
+  mentor: thoreau
+  problem: love
+  query: henry david thoreau on love
+  status: queued
+- slug: letters/seneca-on-friendship
+  type: letter
+  mentor: seneca
+  problem: friendship
+  query: seneca on friendship
+  status: queued
+- slug: letters/rumi-on-friendship
+  type: letter
+  mentor: rumi
+  problem: friendship
+  query: rumi on friendship
+  status: queued
+- slug: letters/confucius-on-friendship
+  type: letter
+  mentor: confucius
+  problem: friendship
+  query: confucius on friendship
+  status: queued
+- slug: letters/emerson-on-friendship
+  type: letter
+  mentor: emerson
+  problem: friendship
+  query: ralph waldo emerson on friendship
+  status: queued
+- slug: letters/marcus-aurelius-on-friendship
+  type: letter
+  mentor: marcus-aurelius
+  problem: friendship
+  query: marcus aurelius on friendship
+  status: queued
+- slug: letters/epictetus-on-friendship
+  type: letter
+  mentor: epictetus
+  problem: friendship
+  query: epictetus on friendship
+  status: queued
+- slug: letters/socrates-on-friendship
+  type: letter
+  mentor: socrates
+  problem: friendship
+  query: socrates on friendship
+  status: queued
+- slug: letters/lao-tzu-on-friendship
+  type: letter
+  mentor: lao-tzu
+  problem: friendship
+  query: lao tzu on friendship
+  status: queued
+- slug: letters/buddha-on-friendship
+  type: letter
+  mentor: buddha
+  problem: friendship
+  query: the buddha on friendship
+  status: queued
+- slug: letters/maimonides-on-friendship
+  type: letter
+  mentor: maimonides
+  problem: friendship
+  query: maimonides on friendship
+  status: queued
+- slug: letters/hillel-on-friendship
+  type: letter
+  mentor: hillel
+  problem: friendship
+  query: hillel the elder on friendship
+  status: queued
+- slug: letters/tolstoy-on-friendship
+  type: letter
+  mentor: tolstoy
+  problem: friendship
+  query: leo tolstoy on friendship
+  status: queued
+- slug: letters/dostoevsky-on-friendship
+  type: letter
+  mentor: dostoevsky
+  problem: friendship
+  query: fyodor dostoevsky on friendship
+  status: queued
+- slug: letters/chekhov-on-friendship
+  type: letter
+  mentor: chekhov
+  problem: friendship
+  query: anton chekhov on friendship
+  status: queued
+- slug: letters/thoreau-on-friendship
+  type: letter
+  mentor: thoreau
+  problem: friendship
+  query: henry david thoreau on friendship
+  status: queued
+- slug: letters/buddha-on-forgiveness
+  type: letter
+  mentor: buddha
+  problem: forgiveness
+  query: the buddha on forgiveness
+  status: queued
+- slug: letters/maimonides-on-forgiveness
+  type: letter
+  mentor: maimonides
+  problem: forgiveness
+  query: maimonides on forgiveness
+  status: queued
+- slug: letters/marcus-aurelius-on-forgiveness
+  type: letter
+  mentor: marcus-aurelius
+  problem: forgiveness
+  query: marcus aurelius on forgiveness
+  status: queued
+- slug: letters/seneca-on-forgiveness
+  type: letter
+  mentor: seneca
+  problem: forgiveness
+  query: seneca on forgiveness
+  status: queued
+- slug: letters/epictetus-on-forgiveness
+  type: letter
+  mentor: epictetus
+  problem: forgiveness
+  query: epictetus on forgiveness
+  status: queued
+- slug: letters/socrates-on-forgiveness
+  type: letter
+  mentor: socrates
+  problem: forgiveness
+  query: socrates on forgiveness
+  status: queued
+- slug: letters/confucius-on-forgiveness
+  type: letter
+  mentor: confucius
+  problem: forgiveness
+  query: confucius on forgiveness
+  status: queued
+- slug: letters/lao-tzu-on-forgiveness
+  type: letter
+  mentor: lao-tzu
+  problem: forgiveness
+  query: lao tzu on forgiveness
+  status: queued
+- slug: letters/rumi-on-forgiveness
+  type: letter
+  mentor: rumi
+  problem: forgiveness
+  query: rumi on forgiveness
+  status: queued
+- slug: letters/hillel-on-forgiveness
+  type: letter
+  mentor: hillel
+  problem: forgiveness
+  query: hillel the elder on forgiveness
+  status: queued
+- slug: letters/tolstoy-on-forgiveness
+  type: letter
+  mentor: tolstoy
+  problem: forgiveness
+  query: leo tolstoy on forgiveness
+  status: queued
+- slug: letters/dostoevsky-on-forgiveness
+  type: letter
+  mentor: dostoevsky
+  problem: forgiveness
+  query: fyodor dostoevsky on forgiveness
+  status: queued
+- slug: letters/chekhov-on-forgiveness
+  type: letter
+  mentor: chekhov
+  problem: forgiveness
+  query: anton chekhov on forgiveness
+  status: queued
+- slug: letters/emerson-on-forgiveness
+  type: letter
+  mentor: emerson
+  problem: forgiveness
+  query: ralph waldo emerson on forgiveness
+  status: queued
+- slug: letters/thoreau-on-forgiveness
+  type: letter
+  mentor: thoreau
+  problem: forgiveness
+  query: henry david thoreau on forgiveness
+  status: queued
+- slug: letters/dostoevsky-on-overthinking
+  type: letter
+  mentor: dostoevsky
+  problem: overthinking
+  query: dostoevsky on thinking too much
+  status: queued
+- slug: letters/marcus-aurelius-on-overthinking
+  type: letter
+  mentor: marcus-aurelius
+  problem: overthinking
+  query: marcus aurelius on overthinking
+  status: queued
+- slug: letters/seneca-on-overthinking
+  type: letter
+  mentor: seneca
+  problem: overthinking
+  query: seneca on overthinking
+  status: queued
+- slug: letters/epictetus-on-overthinking
+  type: letter
+  mentor: epictetus
+  problem: overthinking
+  query: epictetus on overthinking
+  status: queued
+- slug: letters/socrates-on-overthinking
+  type: letter
+  mentor: socrates
+  problem: overthinking
+  query: socrates on overthinking
+  status: queued
+- slug: letters/confucius-on-overthinking
+  type: letter
+  mentor: confucius
+  problem: overthinking
+  query: confucius on overthinking
+  status: queued
+- slug: letters/lao-tzu-on-overthinking
+  type: letter
+  mentor: lao-tzu
+  problem: overthinking
+  query: lao tzu on overthinking
+  status: queued
+- slug: letters/buddha-on-overthinking
+  type: letter
+  mentor: buddha
+  problem: overthinking
+  query: the buddha on overthinking
+  status: queued
+- slug: letters/rumi-on-overthinking
+  type: letter
+  mentor: rumi
+  problem: overthinking
+  query: rumi on overthinking
+  status: queued
+- slug: letters/maimonides-on-overthinking
+  type: letter
+  mentor: maimonides
+  problem: overthinking
+  query: maimonides on overthinking
+  status: queued
+- slug: letters/hillel-on-overthinking
+  type: letter
+  mentor: hillel
+  problem: overthinking
+  query: hillel the elder on overthinking
+  status: queued
+- slug: letters/tolstoy-on-overthinking
+  type: letter
+  mentor: tolstoy
+  problem: overthinking
+  query: leo tolstoy on overthinking
+  status: queued
+- slug: letters/chekhov-on-overthinking
+  type: letter
+  mentor: chekhov
+  problem: overthinking
+  query: anton chekhov on overthinking
+  status: queued
+- slug: letters/emerson-on-overthinking
+  type: letter
+  mentor: emerson
+  problem: overthinking
+  query: ralph waldo emerson on overthinking
+  status: queued
+- slug: letters/thoreau-on-overthinking
+  type: letter
+  mentor: thoreau
+  problem: overthinking
+  query: henry david thoreau on overthinking
+  status: queued
+- slug: letters/marcus-aurelius-on-regret
+  type: letter
+  mentor: marcus-aurelius
+  problem: regret
+  query: marcus aurelius on regret
+  status: queued
+- slug: letters/seneca-on-regret
+  type: letter
+  mentor: seneca
+  problem: regret
+  query: seneca on regret
+  status: queued
+- slug: letters/epictetus-on-regret
+  type: letter
+  mentor: epictetus
+  problem: regret
+  query: epictetus on regret
+  status: queued
+- slug: letters/socrates-on-regret
+  type: letter
+  mentor: socrates
+  problem: regret
+  query: socrates on regret
+  status: queued
+- slug: letters/confucius-on-regret
+  type: letter
+  mentor: confucius
+  problem: regret
+  query: confucius on regret
+  status: queued
+- slug: letters/lao-tzu-on-regret
+  type: letter
+  mentor: lao-tzu
+  problem: regret
+  query: lao tzu on regret
+  status: queued
+- slug: letters/buddha-on-regret
+  type: letter
+  mentor: buddha
+  problem: regret
+  query: the buddha on regret
+  status: queued
+- slug: letters/rumi-on-regret
+  type: letter
+  mentor: rumi
+  problem: regret
+  query: rumi on regret
+  status: queued
+- slug: letters/maimonides-on-regret
+  type: letter
+  mentor: maimonides
+  problem: regret
+  query: maimonides on regret
+  status: queued
+- slug: letters/hillel-on-regret
+  type: letter
+  mentor: hillel
+  problem: regret
+  query: hillel the elder on regret
+  status: queued
+- slug: letters/tolstoy-on-regret
+  type: letter
+  mentor: tolstoy
+  problem: regret
+  query: leo tolstoy on regret
+  status: queued
+- slug: letters/dostoevsky-on-regret
+  type: letter
+  mentor: dostoevsky
+  problem: regret
+  query: fyodor dostoevsky on regret
+  status: queued
+- slug: letters/chekhov-on-regret
+  type: letter
+  mentor: chekhov
+  problem: regret
+  query: anton chekhov on regret
+  status: queued
+- slug: letters/emerson-on-regret
+  type: letter
+  mentor: emerson
+  problem: regret
+  query: ralph waldo emerson on regret
+  status: queued
+- slug: letters/thoreau-on-regret
+  type: letter
+  mentor: thoreau
+  problem: regret
+  query: henry david thoreau on regret
+  status: queued
