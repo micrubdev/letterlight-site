@@ -1159,90 +1159,6 @@
   problem: breakup
   query: maimonides on breakup
   status: published
-- slug: letters/dostoevsky-on-anger
-  type: letter
-  mentor: dostoevsky
-  problem: anger
-  query: fyodor dostoevsky on anger
-  status: queued
-- slug: letters/rumi-on-burnout
-  type: letter
-  mentor: rumi
-  problem: burnout
-  query: rumi on burnout
-  status: queued
-- slug: letters/tolstoy-on-losing-your-job
-  type: letter
-  mentor: tolstoy
-  problem: losing-your-job
-  query: leo tolstoy on losing your job
-  status: queued
-- slug: letters/chekhov-on-caring-for-a-parent
-  type: letter
-  mentor: chekhov
-  problem: caring-for-a-parent
-  query: anton chekhov on caring for an aging parent
-  status: queued
-- slug: letters/dostoevsky-on-fear-of-death
-  type: letter
-  mentor: dostoevsky
-  problem: fear-of-death
-  query: fyodor dostoevsky on fear of death
-  status: queued
-- slug: letters/maimonides-on-losing-your-job
-  type: letter
-  mentor: maimonides
-  problem: losing-your-job
-  query: maimonides on losing your job
-  status: queued
-- slug: letters/hillel-on-caring-for-a-parent
-  type: letter
-  mentor: hillel
-  problem: caring-for-a-parent
-  query: hillel the elder on caring for an aging parent
-  status: queued
-- slug: letters/buddha-on-losing-your-job
-  type: letter
-  mentor: buddha
-  problem: losing-your-job
-  query: the buddha on losing your job
-  status: queued
-- slug: letters/rumi-on-caring-for-a-parent
-  type: letter
-  mentor: rumi
-  problem: caring-for-a-parent
-  query: rumi on caring for an aging parent
-  status: queued
-- slug: letters/chekhov-on-losing-your-job
-  type: letter
-  mentor: chekhov
-  problem: losing-your-job
-  query: anton chekhov on losing your job
-  status: queued
-- slug: letters/maimonides-on-fear-of-death
-  type: letter
-  mentor: maimonides
-  problem: fear-of-death
-  query: maimonides on fear of death
-  status: queued
-- slug: letters/dostoevsky-on-caring-for-a-parent
-  type: letter
-  mentor: dostoevsky
-  problem: caring-for-a-parent
-  query: fyodor dostoevsky on caring for an aging parent
-  status: queued
-- slug: letters/hillel-on-losing-your-job
-  type: letter
-  mentor: hillel
-  problem: losing-your-job
-  query: hillel the elder on losing your job
-  status: queued
-- slug: letters/dostoevsky-on-losing-your-job
-  type: letter
-  mentor: dostoevsky
-  problem: losing-your-job
-  query: fyodor dostoevsky on losing your job
-  status: queued
 - slug: letters/rumi-on-love
   type: letter
   mentor: rumi
@@ -1332,6 +1248,90 @@
   mentor: thoreau
   problem: love
   query: henry david thoreau on love
+  status: queued
+- slug: letters/dostoevsky-on-anger
+  type: letter
+  mentor: dostoevsky
+  problem: anger
+  query: fyodor dostoevsky on anger
+  status: queued
+- slug: letters/rumi-on-burnout
+  type: letter
+  mentor: rumi
+  problem: burnout
+  query: rumi on burnout
+  status: queued
+- slug: letters/tolstoy-on-losing-your-job
+  type: letter
+  mentor: tolstoy
+  problem: losing-your-job
+  query: leo tolstoy on losing your job
+  status: queued
+- slug: letters/chekhov-on-caring-for-a-parent
+  type: letter
+  mentor: chekhov
+  problem: caring-for-a-parent
+  query: anton chekhov on caring for an aging parent
+  status: queued
+- slug: letters/dostoevsky-on-fear-of-death
+  type: letter
+  mentor: dostoevsky
+  problem: fear-of-death
+  query: fyodor dostoevsky on fear of death
+  status: queued
+- slug: letters/maimonides-on-losing-your-job
+  type: letter
+  mentor: maimonides
+  problem: losing-your-job
+  query: maimonides on losing your job
+  status: queued
+- slug: letters/hillel-on-caring-for-a-parent
+  type: letter
+  mentor: hillel
+  problem: caring-for-a-parent
+  query: hillel the elder on caring for an aging parent
+  status: queued
+- slug: letters/buddha-on-losing-your-job
+  type: letter
+  mentor: buddha
+  problem: losing-your-job
+  query: the buddha on losing your job
+  status: queued
+- slug: letters/rumi-on-caring-for-a-parent
+  type: letter
+  mentor: rumi
+  problem: caring-for-a-parent
+  query: rumi on caring for an aging parent
+  status: queued
+- slug: letters/chekhov-on-losing-your-job
+  type: letter
+  mentor: chekhov
+  problem: losing-your-job
+  query: anton chekhov on losing your job
+  status: queued
+- slug: letters/maimonides-on-fear-of-death
+  type: letter
+  mentor: maimonides
+  problem: fear-of-death
+  query: maimonides on fear of death
+  status: queued
+- slug: letters/dostoevsky-on-caring-for-a-parent
+  type: letter
+  mentor: dostoevsky
+  problem: caring-for-a-parent
+  query: fyodor dostoevsky on caring for an aging parent
+  status: queued
+- slug: letters/hillel-on-losing-your-job
+  type: letter
+  mentor: hillel
+  problem: losing-your-job
+  query: hillel the elder on losing your job
+  status: queued
+- slug: letters/dostoevsky-on-losing-your-job
+  type: letter
+  mentor: dostoevsky
+  problem: losing-your-job
+  query: fyodor dostoevsky on losing your job
   status: queued
 - slug: letters/seneca-on-friendship
   type: letter
