@@ -1224,37 +1224,37 @@
   mentor: seneca
   problem: love
   query: seneca on love
-  status: queued
+  status: published
 - slug: letters/epictetus-on-love
   type: letter
   mentor: epictetus
   problem: love
   query: epictetus on love
-  status: queued
+  status: published
 - slug: letters/maimonides-on-love
   type: letter
   mentor: maimonides
   problem: love
   query: maimonides on love
-  status: queued
+  status: published
 - slug: letters/hillel-on-love
   type: letter
   mentor: hillel
   problem: love
   query: hillel the elder on love
-  status: queued
+  status: published
 - slug: letters/thoreau-on-love
   type: letter
   mentor: thoreau
   problem: love
   query: henry david thoreau on love
-  status: queued
+  status: published
 - slug: letters/dostoevsky-on-anger
   type: letter
   mentor: dostoevsky
   problem: anger
   query: fyodor dostoevsky on anger
-  status: queued
+  status: published
 - slug: letters/rumi-on-burnout
   type: letter
   mentor: rumi
@@ -1266,19 +1266,19 @@
   mentor: tolstoy
   problem: losing-your-job
   query: leo tolstoy on losing your job
-  status: queued
+  status: published
 - slug: letters/chekhov-on-caring-for-a-parent
   type: letter
   mentor: chekhov
   problem: caring-for-a-parent
   query: anton chekhov on caring for an aging parent
-  status: queued
+  status: published
 - slug: letters/dostoevsky-on-fear-of-death
   type: letter
   mentor: dostoevsky
   problem: fear-of-death
   query: fyodor dostoevsky on fear of death
-  status: queued
+  status: published
 - slug: letters/maimonides-on-losing-your-job
   type: letter
   mentor: maimonides
@@ -1296,7 +1296,7 @@
   mentor: buddha
   problem: losing-your-job
   query: the buddha on losing your job
-  status: queued
+  status: published
 - slug: letters/rumi-on-caring-for-a-parent
   type: letter
   mentor: rumi

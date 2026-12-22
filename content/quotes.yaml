@@ -1439,3 +1439,83 @@
   translation: Constance Garnett (1916)
   source_url: https://en.wikisource.org/wiki/The_Tales_of_Chekhov/Volume_1/The_Darling
   verified: 2026-12-22
+- id: seneca-beginning-new-friendships
+  mentor: seneca
+  text: "Now there is great pleasure, not only in maintaining old and established friendships, but also in beginning and acquiring new ones."
+  work: Moral Letters to Lucilius
+  location: Letter 9 (quoting Hecato)
+  translation: Richard Mott Gummere (1917)
+  source_url: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_9
+  verified: 2026-12-22
+- id: epictetus-kiss-things-which-are-human
+  mentor: epictetus
+  text: "If you kiss your child, or your wife, say that you only kiss things which are human"
+  work: The Enchiridion
+  location: Chapter 3
+  translation: Elizabeth Carter (1758)
+  source_url: https://classics.mit.edu/Epictetus/epicench.html
+  verified: 2026-12-22
+- id: maimonides-perfect-love-brotherhood
+  mentor: maimonides
+  text: "Perfect love, brotherhood, and mutual assistance is only found among those near to each other by relationship."
+  work: The Guide for the Perplexed
+  location: Part III, Chapter XLIX
+  translation: Michael Friedländer (1904)
+  source_url: https://en.wikisource.org/wiki/The_Guide_for_the_Perplexed_(Friedlander)/Part_III/Chapters
+  verified: 2026-12-22
+- id: hillel-disciples-of-aaron
+  mentor: hillel
+  text: "Be of the disciples of Aaron, loving peace and pursuing peace; love your fellow creatures and draw them nigh unto the Law!"
+  work: Pirkei Avot (Ethics of the Fathers)
+  location: Chapter 1, 12
+  translation: Jewish Encyclopedia (1906)
+  source_url: https://en.wikisource.org/wiki/Jewish_Encyclopedia/Aaron
+  verified: 2026-12-22
+- id: thoreau-love-your-life
+  mentor: thoreau
+  text: "Love your life, poor as it is. You may perhaps have some pleasant, thrilling, glorious hours, even in a poorhouse."
+  work: Walden
+  location: Conclusion
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Walden_(1893)_Thoreau/Chapter_XVIII
+  verified: 2026-12-22
+- id: dostoevsky-pleasant-to-take-offence
+  mentor: dostoevsky
+  text: "The man who lies to himself can be more easily offended than anyone. You know it is sometimes very pleasant to take offence, isn't it?"
+  work: The Brothers Karamazov
+  location: Book II, Chapter 2
+  translation: Constance Garnett (1912)
+  source_url: https://en.wikisource.org/wiki/The_Brothers_Karamazov/Book_II/Chapter_2
+  verified: 2026-12-22
+- id: tolstoy-work-will-bring-them-together
+  mentor: tolstoy
+  text: "'Work will bring them together,' thought God."
+  work: Work, Death and Sickness
+  location: Twenty-three Tales
+  translation: Louise and Aylmer Maude (1906)
+  source_url: https://en.wikisource.org/wiki/Twenty-three_Tales/Work,_Death_and_Sickness
+  verified: 2026-12-22
+- id: chekhov-with-him-she-was-shy
+  mentor: chekhov
+  text: "with other people his old mother behaved in a simple, ordinary way, while with him, her son, she was shy, spoke little, and did not say what she meant"
+  work: The Bishop
+  location: The Tales of Chekhov, Volume 7
+  translation: Constance Garnett (1919)
+  source_url: https://en.wikisource.org/wiki/The_Tales_of_Chekhov/Volume_7/The_Bishop
+  verified: 2026-12-22
+- id: buddha-ashamed-of-what-they-ought-not
+  mentor: buddha
+  text: "They who are ashamed of what they ought not to be ashamed of, and are not ashamed of what they ought to be ashamed of, such men, embracing false doctrines enter the evil path."
+  work: Dhammapada
+  location: Verse 316
+  translation: F. Max Müller (1881)
+  source_url: https://en.wikisource.org/wiki/Dhammapada_(Muller)
+  verified: 2026-12-22
+- id: dostoevsky-only-to-live
+  mentor: dostoevsky
+  text: "Only to live, to live and live! Life, whatever it may be!"
+  work: Crime and Punishment
+  location: Part II, Chapter VI
+  translation: Constance Garnett (1914)
+  source_url: https://en.wikisource.org/wiki/Crime_and_Punishment/Part_II/Chapter_VI
+  verified: 2026-12-22
