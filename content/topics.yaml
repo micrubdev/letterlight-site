@@ -1164,61 +1164,61 @@
   mentor: rumi
   problem: love
   query: rumi on love
-  status: queued
+  status: published
 - slug: letters/dostoevsky-on-love
   type: letter
   mentor: dostoevsky
   problem: love
   query: fyodor dostoevsky on love
-  status: queued
+  status: published
 - slug: letters/marcus-aurelius-on-love
   type: letter
   mentor: marcus-aurelius
   problem: love
   query: marcus aurelius on love
-  status: queued
+  status: published
 - slug: letters/buddha-on-love
   type: letter
   mentor: buddha
   problem: love
   query: the buddha on love
-  status: queued
+  status: published
 - slug: letters/socrates-on-love
   type: letter
   mentor: socrates
   problem: love
   query: socrates on love
-  status: queued
+  status: published
 - slug: letters/tolstoy-on-love
   type: letter
   mentor: tolstoy
   problem: love
   query: leo tolstoy on love
-  status: queued
+  status: published
 - slug: letters/confucius-on-love
   type: letter
   mentor: confucius
   problem: love
   query: confucius on love
-  status: queued
+  status: published
 - slug: letters/lao-tzu-on-love
   type: letter
   mentor: lao-tzu
   problem: love
   query: lao tzu on love
-  status: queued
+  status: published
 - slug: letters/emerson-on-love
   type: letter
   mentor: emerson
   problem: love
   query: ralph waldo emerson on love
-  status: queued
+  status: published
 - slug: letters/chekhov-on-love
   type: letter
   mentor: chekhov
   problem: love
   query: anton chekhov on love
-  status: queued
+  status: published
 - slug: letters/seneca-on-love
   type: letter
   mentor: seneca

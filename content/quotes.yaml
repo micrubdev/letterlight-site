@@ -1359,3 +1359,83 @@
   translation: Michael Friedländer (1904)
   source_url: https://en.wikisource.org/wiki/The_Guide_for_the_Perplexed_(Friedlander)/Part_III/Chapters
   verified: 2026-12-21
+- id: rumi-sweet-madness
+  mentor: rumi
+  text: "Hail to thee, then, O LOVE, sweet madness! Thou who healest all our infirmities! Who art the physician of our pride and self-conceit!"
+  work: The Masnavi
+  location: Book I, Prologue
+  translation: Edward Henry Whinfield (1887)
+  source_url: https://en.wikisource.org/wiki/Masnavi_I_Ma'navi/Book_I
+  verified: 2026-12-22
+- id: dostoevsky-unable-to-love
+  mentor: dostoevsky
+  text: "Fathers and teachers, I ponder, \"What is hell?\" I maintain that it is the suffering of being unable to love."
+  work: The Brothers Karamazov
+  location: Book VI, Chapter 3
+  translation: Constance Garnett (1912)
+  source_url: https://en.wikisource.org/wiki/The_Brothers_Karamazov/Book_VI/Chapter_3
+  verified: 2026-12-22
+- id: marcus-love-them-truly
+  mentor: marcus-aurelius
+  text: "Adapt thyself to the things with which thy lot has been cast: and the men among whom thou hast received thy portion, love them, but do it truly"
+  work: Meditations
+  location: Book VI, 39
+  translation: George Long (1862)
+  source_url: https://en.wikisource.org/wiki/The_Thoughts_of_the_Emperor_Marcus_Aurelius_Antoninus/Book_VI
+  verified: 2026-12-22
+- id: buddha-hatred-ceases-by-love
+  mentor: buddha
+  text: "For hatred does not cease by hatred at any time: hatred ceases by love, this is an old rule."
+  work: Dhammapada
+  location: Verse 5
+  translation: F. Max Müller (1881)
+  source_url: https://en.wikisource.org/wiki/Dhammapada_(Muller)
+  verified: 2026-12-22
+- id: socrates-nothing-but-matters-of-love
+  mentor: socrates
+  text: "How can I oppose your motion, who profess to understand nothing but matters of love"
+  work: Plato, Symposium
+  location: 177d
+  translation: Benjamin Jowett
+  source_url: https://en.wikisource.org/wiki/Symposium_(Jowett)
+  verified: 2026-12-22
+- id: tolstoy-live-for-others
+  mentor: tolstoy
+  text: "He was right in saying that the only certain happiness in life is to live for others."
+  work: Family Happiness
+  location: Part I
+  translation: Louise and Aylmer Maude
+  source_url: https://en.wikisource.org/wiki/Family_Happiness/1
+  verified: 2026-12-22
+- id: confucius-love-all-men
+  mentor: confucius
+  text: "Fan Ch'ih asked about benevolence. The Master said, \"It is to love all men.\""
+  work: Analects
+  location: Book XII, Chapter 22
+  translation: James Legge (1861)
+  source_url: https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/XII
+  verified: 2026-12-22
+- id: laotzu-good-to-those-not-good
+  mentor: lao-tzu
+  text: "To those who are good (to me), I am good; and to those who are not good (to me), I am also good;--and thus (all) get to be good."
+  work: Tao Te Ching
+  location: Chapter 49
+  translation: James Legge (1891)
+  source_url: https://en.wikisource.org/wiki/Tâo_Teh_King
+  verified: 2026-12-22
+- id: emerson-all-mankind-love-a-lover
+  mentor: emerson
+  text: "All mankind love a lover."
+  work: Love
+  location: Essays, First Series (1841)
+  translation: null
+  source_url: https://en.wikisource.org/wiki/Essays:_First_Series/Love
+  verified: 2026-12-22
+- id: chekhov-could-not-exist-without-loving
+  mentor: chekhov
+  text: "She was always fond of some one, and could not exist without loving."
+  work: The Darling
+  location: The Tales of Chekhov, Volume 1
+  translation: Constance Garnett (1916)
+  source_url: https://en.wikisource.org/wiki/The_Tales_of_Chekhov/Volume_1/The_Darling
+  verified: 2026-12-22
