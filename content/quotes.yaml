@@ -1519,3 +1519,83 @@
   translation: Constance Garnett (1914)
   source_url: https://en.wikisource.org/wiki/Crime_and_Punishment/Part_II/Chapter_VI
   verified: 2026-12-22
+- id: maimonides-contrary-to-his-expectation
+  mentor: maimonides
+  text: "If, therefore, anything happens to him contrary to his expectation, he at once concludes that the whole universe is evil."
+  work: The Guide for the Perplexed
+  location: Part III, Chapter XII
+  translation: Michael Friedländer (1904)
+  source_url: https://en.wikisource.org/wiki/The_Guide_for_the_Perplexed_(Friedlander)/Part_III/Chapters
+  verified: 2026-12-23
+- id: hillel-unpleasant-to-thyself
+  mentor: hillel
+  text: "What is unpleasant to thyself that do not to thy neighbour; this is the whole Law, all else is but its exposition."
+  work: Babylonian Talmud
+  location: Shabbat 31a
+  translation: Wilhelm Bacher, Encyclopædia Britannica (1911)
+  source_url: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hillel
+  verified: 2026-12-23
+- id: rumi-mother-lavish-affection
+  mentor: rumi
+  text: "God devised a thousand plans and arts, To make thy mother lavish affection upon thee."
+  work: The Masnavi
+  location: Book III
+  translation: Edward Henry Whinfield (1887)
+  source_url: https://en.wikisource.org/wiki/Masnavi_I_Ma'navi/Book_III
+  verified: 2026-12-23
+- id: chekhov-strength-to-endure
+  mentor: chekhov
+  text: "it is not the honour and glory of which I have dreamt that is important, it is the strength to endure."
+  work: The Sea-Gull
+  location: Act IV (Nina)
+  translation: Marian Fell (1916)
+  source_url: https://en.wikisource.org/wiki/Plays_by_Anton_Tchekoff_(Fell)/The_Sea-Gull/Act_4
+  verified: 2026-12-23
+- id: maimonides-one-thing-departs
+  mentor: maimonides
+  text: "Even the existence of this corporeal element, low as it in reality is, because it is the source of death and all evils, is likewise good for the permanence of the Universe and the continuation of the order of things, so that one thing departs and the other succeeds."
+  work: The Guide for the Perplexed
+  location: Part III, Chapter X
+  translation: Michael Friedländer (1904)
+  source_url: https://en.wikisource.org/wiki/The_Guide_for_the_Perplexed_(Friedlander)/Part_III/Chapters
+  verified: 2026-12-23
+- id: dostoevsky-good-sacred-memory
+  mentor: dostoevsky
+  text: "some good, sacred memory, preserved from childhood, is perhaps the best education."
+  work: The Brothers Karamazov
+  location: Epilogue, Chapter 3 (Alyosha)
+  translation: Constance Garnett (1912)
+  source_url: https://en.wikisource.org/wiki/The_Brothers_Karamazov/Epilogue/Chapter_3
+  verified: 2026-12-23
+- id: hillel-make-a-name
+  mentor: hillel
+  text: "He who wishes to make a name for himself loses his name"
+  work: Pirkei Avot (Ethics of the Fathers)
+  location: Aboth i. 13
+  translation: Wilhelm Bacher, Encyclopædia Britannica (1911)
+  source_url: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hillel
+  verified: 2026-12-23
+- id: dostoevsky-accustomed-to-anything
+  mentor: dostoevsky
+  text: "Man is a creature that can get accustomed to anything, and I think that is the best definition of him."
+  work: The House of the Dead
+  location: Part I, Chapter 1
+  translation: Constance Garnett (1915)
+  source_url: https://en.wikisource.org/wiki/The_House_of_the_Dead/Part_1/Chapter_1
+  verified: 2026-12-23
+- id: seneca-friendship-is-settled
+  mentor: seneca
+  text: "When friendship is settled, you must trust; before friendship is formed, you must pass judgment."
+  work: Moral Letters to Lucilius
+  location: Letter 3
+  translation: Richard Mott Gummere (1917)
+  source_url: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_3
+  verified: 2026-12-23
+- id: rumi-friend-is-needed
+  mentor: rumi
+  text: "A friend is needed; travel not the road alone, Take not thy own way through this desert!"
+  work: The Masnavi
+  location: Book I
+  translation: Edward Henry Whinfield (1887)
+  source_url: https://en.wikisource.org/wiki/Masnavi_I_Ma'navi/Book_I
+  verified: 2026-12-23

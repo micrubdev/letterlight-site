@@ -1284,13 +1284,13 @@
   mentor: maimonides
   problem: losing-your-job
   query: maimonides on losing your job
-  status: queued
+  status: published
 - slug: letters/hillel-on-caring-for-a-parent
   type: letter
   mentor: hillel
   problem: caring-for-a-parent
   query: hillel the elder on caring for an aging parent
-  status: queued
+  status: published
 - slug: letters/buddha-on-losing-your-job
   type: letter
   mentor: buddha
@@ -1302,49 +1302,49 @@
   mentor: rumi
   problem: caring-for-a-parent
   query: rumi on caring for an aging parent
-  status: queued
+  status: published
 - slug: letters/chekhov-on-losing-your-job
   type: letter
   mentor: chekhov
   problem: losing-your-job
   query: anton chekhov on losing your job
-  status: queued
+  status: published
 - slug: letters/maimonides-on-fear-of-death
   type: letter
   mentor: maimonides
   problem: fear-of-death
   query: maimonides on fear of death
-  status: queued
+  status: published
 - slug: letters/dostoevsky-on-caring-for-a-parent
   type: letter
   mentor: dostoevsky
   problem: caring-for-a-parent
   query: fyodor dostoevsky on caring for an aging parent
-  status: queued
+  status: published
 - slug: letters/hillel-on-losing-your-job
   type: letter
   mentor: hillel
   problem: losing-your-job
   query: hillel the elder on losing your job
-  status: queued
+  status: published
 - slug: letters/dostoevsky-on-losing-your-job
   type: letter
   mentor: dostoevsky
   problem: losing-your-job
   query: fyodor dostoevsky on losing your job
-  status: queued
+  status: published
 - slug: letters/seneca-on-friendship
   type: letter
   mentor: seneca
   problem: friendship
   query: seneca on friendship
-  status: queued
+  status: published
 - slug: letters/rumi-on-friendship
   type: letter
   mentor: rumi
   problem: friendship
   query: rumi on friendship
-  status: queued
+  status: published
 - slug: letters/confucius-on-friendship
   type: letter
   mentor: confucius
