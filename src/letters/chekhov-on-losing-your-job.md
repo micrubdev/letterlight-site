@@ -22,9 +22,9 @@ Let me tell you two stories, and then give you some prescriptions, since I am a 
 
 The first story is about my father. He kept a grocer's shop in Taganrog, a little shop that sold tea, sugar, lamp oil, herrings and everything else, and we boys spent our childhood behind its counter. When I was sixteen the shop failed. My father slipped away to Moscow to escape his creditors, and the rest of the family followed him. I stayed behind in Taganrog alone to finish school, and paid my way by tutoring younger boys. So I learned early how a family looks when the money stops. Ashamed, mostly. Everyone was ashamed in front of the neighbours, and the shame did more harm than the poverty.
 
-The second story is about me. In the autumn of 1896 my play The Seagull opened at the Alexandrinsky Theatre in Petersburg. It was a catastrophe. The audience had come for a comic actress's benefit night and wanted to laugh, and they laughed in all the wrong places. They whistled and talked. I sat through part of it, then left the theatre and walked about the city in the cold until very late, and I swore I would never write for the stage again.
+The second story is about me. In the autumn of 1896 my play The Seagull opened at the Alexandrinsky Theatre in Petersburg. It was a catastrophe. The audience had come for a comic actress's benefit night and wanted to laugh, and they laughed in all the wrong places. They whistled and talked. I sat through as much as I could bear, and afterwards I swore I would never write for the stage again.
 
-Two years later a new theatre in Moscow, a company of young actors, put on the same play, and it was a success. Now they have a seagull on their curtain. The play had not changed very much. The room had.
+Two years later a new theatre in Moscow, a company of young actors, put on the same play, and it was a success. Now a seagull is that theatre's emblem. The play had not changed very much. The room had.
 
 I do not tell you this so that you will think every failure turns into a triumph. Most of them simply turn into an ordinary Tuesday. I tell you because on the night you are thrown out, you believe the verdict is about you, final and complete. Very often it is about the room.
 

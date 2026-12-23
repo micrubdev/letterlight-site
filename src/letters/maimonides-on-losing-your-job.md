@@ -24,7 +24,7 @@ As a physician: for the next month, guard the body, because it carries the mind.
 
 Now as a man.
 
-When I was young, my brother David traded in precious stones, and I studied. It was an arrangement between us. He travelled and earned; I sat with my books and wrote, and lived from what he brought home. Then he sailed for India, and his ship went down in the Indian Ocean. He drowned, and the money of our family went to the bottom with him, along with money others had entrusted to him.
+When I was a younger man, my brother David traded in precious stones, and I studied. It was an arrangement between us. He travelled and earned; I sat with my books and wrote, and lived from what he brought home. Then he sailed for India, and his ship went down in the Indian Ocean. He drowned, and the money of our family went to the bottom with him, along with money others had entrusted to him.
 
 I took to my bed for about a year. I tell you this so that you do not think I write from a cool distance. There was fever, and grief, and under them a feeling that the ground itself had given way.
 

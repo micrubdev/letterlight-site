@@ -20,7 +20,7 @@ You write that for nineteen years you were "the operations manager." People at p
 
 Come, sit. I will tell you about my own work, which was nothing to boast of.
 
-When I came from Babylonia to Jerusalem I was a poor man. I worked as a day labourer and earned one small coin a day. Half of it I gave to the doorkeeper of the house of study, so that he would let me in to hear the teachers. With the other half I kept my household. Nobody at a party would have asked me about my work. I hauled and dug and carried what I was told to carry.
+When I came from Babylonia to Jerusalem I was a poor man. I worked as a day labourer and earned one small coin a day. Half of it I gave to the doorkeeper of the house of study, so that he would let me in to hear the teachers. With the other half I kept my household. Nobody at a party would have asked me about my work. I did whatever work I was hired for that day.
 
 One winter day I earned nothing, and the doorkeeper would not let me in. So I climbed onto the roof and lay beside the skylight, so that I could hear Shemaiah and Abtalion teaching below. It snowed in the night. In the morning they noticed that the room was dark, looked up, and found me under the snow. They brought me down, washed me and sat me by the fire, though it was the Sabbath.
 
@@ -38,6 +38,6 @@ Do not wait until you feel ready. Begin the search this week, and treat it like 
 
 Learn something in the time between. Knowledge that is not added to slowly drains away, and you have the hours now. Take a course. Read the book everyone at work pretended to have read. You will come to your next position with more than you left with.
 
-Take whatever honest work comes while you look, even if it is beneath the title you had. I carried loads. There is no shame in a day's labour, only in pretending to be what you are not.
+Take whatever honest work comes while you look, even if it is beneath the title you had. I worked for day wages. There is no shame in a day's labour, only in pretending to be what you are not.
 
 And when someone at a party asks what you do, try saying the truth, plainly. "I ran operations for a factory for nineteen years. It was sold. I'm looking for my next place, and in the meantime I'm learning Spanish and fixing my daughter's bicycle." You will find that people lean in. A man who is honest about where he stands is more interesting than any title.

@@ -21,7 +21,7 @@ Pour some tea. Let us talk about friends.
 
 I was a respectable man of thirty-seven, a teacher of the law with many students, when a wandering dervish named Shams came to Konya. People said he was rude, ragged, impossible. Within weeks I had stopped teaching and spent whole days shut away with him, talking. My students were furious. My family did not understand. I had found the friend who showed me myself, and I could not do anything else.
 
-Then he vanished. He came back, and then vanished again, and that time he did not return. I looked for him. I went to Damascus twice. And somewhere on that road I understood that what he had given me had not left with him. I began to sing it. Much of what I wrote afterwards is a letter to that friend.
+Then he vanished. He came back, and then vanished again, and that time he did not return. I went all the way to Damascus to look for him. And somewhere on that road I understood that what he had given me had not left with him. I began to sing it. Much of what I wrote afterwards is a letter to that friend.
 
 So I know that a friendship can turn a life upside down, and I know that it can end. I want to tell you what I learned about both.
 

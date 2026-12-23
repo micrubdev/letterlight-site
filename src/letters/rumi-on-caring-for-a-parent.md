@@ -19,7 +19,7 @@ You write to me at two in the morning, because that is when your father wakes an
 
 I am awake with you. The night is when the heart speaks.
 
-When I was a boy my father was a preacher and teacher in Balkh. We left our city when I was young and travelled for years, through Baghdad and Mecca and many towns, until at last we came to Konya. By then he was an old man. He taught there for only a few years before he died, and I, still in my twenties, stood up in his place.
+When I was a boy my father was a preacher and teacher in the lands of Balkh. We left our home when I was young and travelled for years, through Baghdad and Mecca and many towns, until at last we came to Konya. By then he was an old man. He taught there for only a few years before he died, and I, still in my twenties, stood up in his place.
 
 So I watched my father grow old in a city that was not the one he was born in. I do not know whether I cared for him well. I only want you to know that I have stood in the doorway too.
 
